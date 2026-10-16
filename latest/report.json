@@ -1,5 +1,5 @@
 {
-  "runAt": "2026-09-18T15:39:45.395Z",
+  "runAt": "2026-10-16T15:56:46.735Z",
   "biweeklySlot": true,
   "skippedBiweekly": false,
   "hasUpdates": true,
@@ -1477,7 +1477,7 @@
       "status": "auto",
       "hasUpdate": false,
       "parsed": {
-        "contentHash": "6003ae97882fbe91",
+        "contentHash": "92693f5c59a78056",
         "html": "[70897 bytes omitted]",
         "detectedDataYear": "2025",
         "detectedFactor": 0.467,
@@ -1551,7 +1551,7 @@
         "url": "https://www.moeaea.gov.tw/ecw/populace/content/SubMenu.aspx?menu_id=114",
         "title": "Last successful discovery URL",
         "method": "snapshot_sticky",
-        "contentHash": "6003ae97882fbe91"
+        "contentHash": "92693f5c59a78056"
       }
     },
     {
@@ -1635,13 +1635,45 @@
         "sourceUrl": "https://www.gir.go.kr/home/board/list.do?menuId=36&boardId=82&boardMasterId=2&boardCategoryId=",
         "currentDataYear": "2020-2022"
       },
-      "status": "failed",
+      "status": "auto",
       "hasUpdate": false,
-      "parsed": null,
-      "outputRows": [],
+      "parsed": {
+        "contentHash": "4e1c234d8c5f551d",
+        "html": "[436971 bytes omitted]",
+        "detectedDataYear": "2020-2022",
+        "detectedFactor": 0.4541,
+        "announcementYear": 2025,
+        "sourceOrg": "Greenhouse Gas Inventory and Research Center of Korea",
+        "confidence": "high"
+      },
+      "outputRows": [
+        {
+          "id": "",
+          "greenhouseGas": "CO2",
+          "displayNameZh": "韓國國家電力係數-2020-2022",
+          "displayNameEn": "Korea Electricity-2020-2022",
+          "emissionFactor": "0.4541",
+          "unitDenominator": "度(kWh)",
+          "unitNumerator": "公斤(kg)",
+          "announcementYear": "2025",
+          "source": "Greenhouse Gas Inventory and Research Center of Korea",
+          "regionCode": "KR",
+          "lifecycleScope": "大門到大門",
+          "inventoryStart": "2020/1/1",
+          "inventoryEnd": "2022/12/31",
+          "techDescZh": "取自Greenhouse Gas Inventory and Research Center of Korea公告之韓國國家電力係數",
+          "techDescEn": "Taken from the national power factor announced by Greenhouse Gas Inventory and Research Center of Korea.",
+          "exclusions": "",
+          "notes": ""
+        }
+      ],
       "resourceYearUpdate": null,
-      "message": "無可用候選 URL",
-      "discovery": null
+      "discovery": {
+        "url": "https://www.gir.go.kr/home/board/read.do?pagerOffset=0&maxPageItems=10&maxIndexPages=10&searchKey=&searchValue=&menuId=36&boardId=82&boardMasterId=2&boardCategoryId=&pagerOffset=",
+        "title": "Last successful discovery URL",
+        "method": "snapshot_sticky",
+        "contentHash": "4e1c234d8c5f551d"
+      }
     },
     {
       "resource": {
@@ -1844,8 +1876,8 @@
       "status": "auto",
       "hasUpdate": false,
       "parsed": {
-        "contentHash": "6e04e9f07d7564de",
-        "html": "[103014 bytes omitted]",
+        "contentHash": "76fc027888afe0d8",
+        "html": "[102425 bytes omitted]",
         "detectedDataYear": "2022-2024",
         "detectedFactor": 0.475,
         "announcementYear": 2026,
@@ -1878,7 +1910,7 @@
         "url": "https://thaicarbonlabel.tgo.or.th/index.php?lang=EN&mod=YjNKbllXNXBlbUYwYVc5dVgyVnRhWE56YVc5dQ",
         "title": "Last successful discovery URL",
         "method": "snapshot_sticky",
-        "contentHash": "6e04e9f07d7564de"
+        "contentHash": "76fc027888afe0d8"
       }
     },
     {
@@ -1894,8 +1926,8 @@
       "status": "auto",
       "hasUpdate": false,
       "parsed": {
-        "contentHash": "cbf5a0e1ccba1868",
-        "html": "[307829 bytes omitted]",
+        "contentHash": "dcfe32285fbfac11",
+        "html": "[309026 bytes omitted]",
         "detectedDataYear": "2023",
         "detectedFactor": 0.6592,
         "announcementYear": 2024,
@@ -1928,7 +1960,7 @@
         "url": "https://www.climatechange.vn/climate_news/viet-nams-2023-updated-grid-emission-factor-signifies-lower-electricity-emissions/",
         "title": "Last successful discovery URL",
         "method": "snapshot_sticky",
-        "contentHash": "cbf5a0e1ccba1868"
+        "contentHash": "dcfe32285fbfac11"
       }
     },
     {
@@ -1944,8 +1976,8 @@
       "status": "needs_review",
       "hasUpdate": true,
       "parsed": {
-        "contentHash": "3cb2d14987488349",
-        "html": "[43373 bytes omitted]",
+        "contentHash": "38fa9ead2f894951",
+        "html": "[45073 bytes omitted]",
         "detectedDataYear": "2019-2021",
         "detectedFactor": null,
         "announcementYear": 2022,
@@ -1980,14 +2012,14 @@
         "url": "https://doe.gov.ph/announcements/national-grid-emission-factor-2019-202",
         "title": "Last successful discovery URL",
         "method": "snapshot_sticky",
-        "contentHash": "3cb2d14987488349"
+        "contentHash": "38fa9ead2f894951"
       },
       "savedAttachments": [
         {
           "resourceId": "9",
           "country": "菲律賓",
           "filename": "source_url.txt",
-          "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-09-18/9_菲律賓/source_url.txt",
+          "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-10-16/9_菲律賓/source_url.txt",
           "sourceUrl": "https://doe.gov.ph/announcements/national-grid-emission-factor-2019-202",
           "format": "text"
         }
@@ -2003,16 +2035,16 @@
         "sourceUrl": "https://cea.nic.in/cdm-co2-baseline-database/?lang=en",
         "currentDataYear": "2024-2025"
       },
-      "status": "auto",
-      "hasUpdate": false,
+      "status": "needs_review",
+      "hasUpdate": true,
       "parsed": {
-        "contentHash": "30d9d02bfa17fe95",
-        "html": "[300265 bytes omitted]",
+        "contentHash": "c203078a3b72e5a1",
+        "html": "[9995 bytes omitted]",
         "detectedDataYear": "2024-2025",
-        "detectedFactor": 0.711725,
+        "detectedFactor": null,
         "announcementYear": 2025,
         "sourceOrg": "Central Electricity Authority of India",
-        "confidence": "high"
+        "confidence": "low"
       },
       "outputRows": [
         {
@@ -2020,7 +2052,7 @@
           "greenhouseGas": "CO2",
           "displayNameZh": "印度國家電力係數-2024-2025",
           "displayNameEn": "India Electricity-2024-2025",
-          "emissionFactor": "0.711725",
+          "emissionFactor": "",
           "unitDenominator": "度(kWh)",
           "unitNumerator": "公斤(kg)",
           "announcementYear": "2025",
@@ -2040,8 +2072,18 @@
         "url": "https://cea.nic.in/wp-content/uploads/baseline/2025/12/CO2_Database_V_21.0.xlsx",
         "title": "Last successful discovery URL",
         "method": "snapshot_sticky",
-        "contentHash": "30d9d02bfa17fe95"
-      }
+        "contentHash": "c203078a3b72e5a1"
+      },
+      "savedAttachments": [
+        {
+          "resourceId": "10",
+          "country": "印度",
+          "filename": "CO2_Database_V_21.0.txt",
+          "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-10-16/10_印度/CO2_Database_V_21.0.txt",
+          "sourceUrl": "https://cea.nic.in/wp-content/uploads/baseline/2025/12/CO2_Database_V_21.0.xlsx",
+          "format": "text"
+        }
+      ]
     },
     {
       "resource": {
@@ -3835,8 +3877,8 @@
       "status": "auto",
       "hasUpdate": true,
       "parsed": {
-        "contentHash": "36e5f7bf2e03aea3",
-        "html": "[1925298 bytes omitted]",
+        "contentHash": "bf50a079ccd0bf8a",
+        "html": "[126711 bytes omitted]",
         "detectedDataYear": "2026",
         "detectedFactor": null,
         "announcementYear": 2026,
@@ -4097,54 +4139,46 @@
         "url": "https://www.canada.ca/en/environment-climate-change/services/climate-change/pricing-pollution-how-it-will-work/output-based-pricing-system/federal-greenhouse-gas-offset-system/emission-factors-reference-values.html",
         "title": "Last successful discovery URL",
         "method": "snapshot_sticky",
-        "contentHash": "36e5f7bf2e03aea3"
+        "contentHash": "bf50a079ccd0bf8a"
       },
       "savedAttachments": [
         {
           "resourceId": "22",
           "country": "加拿大",
           "filename": "Download the alternative format.pdf",
-          "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-09-18/22_加拿大/Download the alternative format.pdf",
+          "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-10-16/22_加拿大/Download the alternative format.pdf",
           "sourceUrl": "https://publications.gc.ca/collections/collection_2026/eccc/En84-294-2026-eng.pdf",
-          "format": "pdf"
-        },
-        {
-          "resourceId": "22",
-          "country": "加拿大",
-          "filename": "Chapter 6_ quantifying greenhouse gas sources and sinks in managed forest systems.pdf",
-          "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-09-18/22_加拿大/Chapter 6_ quantifying greenhouse gas sources and sinks in managed forest systems.pdf",
-          "sourceUrl": "https://www.usda.gov/sites/default/files/documents/USDATB1939_07072014.pdf",
           "format": "pdf"
         }
       ]
     }
   ],
   "resourceYearChanges": [],
-  "outputFile": "/home/runner/work/emissionfactor/emissionfactor/data/output/EF_output_2026-09-18.csv",
+  "outputFile": "/home/runner/work/emissionfactor/emissionfactor/data/output/EF_output_2026-10-16.csv",
   "reportFile": null,
   "attachmentFiles": [
     {
       "resourceId": "9",
       "country": "菲律賓",
       "filename": "source_url.txt",
-      "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-09-18/9_菲律賓/source_url.txt",
+      "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-10-16/9_菲律賓/source_url.txt",
       "sourceUrl": "https://doe.gov.ph/announcements/national-grid-emission-factor-2019-202",
+      "format": "text"
+    },
+    {
+      "resourceId": "10",
+      "country": "印度",
+      "filename": "CO2_Database_V_21.0.txt",
+      "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-10-16/10_印度/CO2_Database_V_21.0.txt",
+      "sourceUrl": "https://cea.nic.in/wp-content/uploads/baseline/2025/12/CO2_Database_V_21.0.xlsx",
       "format": "text"
     },
     {
       "resourceId": "22",
       "country": "加拿大",
       "filename": "Download the alternative format.pdf",
-      "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-09-18/22_加拿大/Download the alternative format.pdf",
+      "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-10-16/22_加拿大/Download the alternative format.pdf",
       "sourceUrl": "https://publications.gc.ca/collections/collection_2026/eccc/En84-294-2026-eng.pdf",
-      "format": "pdf"
-    },
-    {
-      "resourceId": "22",
-      "country": "加拿大",
-      "filename": "Chapter 6_ quantifying greenhouse gas sources and sinks in managed forest systems.pdf",
-      "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-09-18/22_加拿大/Chapter 6_ quantifying greenhouse gas sources and sinks in managed forest systems.pdf",
-      "sourceUrl": "https://www.usda.gov/sites/default/files/documents/USDATB1939_07072014.pdf",
       "format": "pdf"
     }
   ],

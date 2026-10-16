@@ -1,8 +1,8 @@
 {
-  "publishedAt": "2026-09-18T15:41:40.180Z",
+  "publishedAt": "2026-10-16T15:58:16.884Z",
   "source": "emissionfactor",
-  "csv": "EF_output_2026-09-18.csv",
-  "report": "report_2026-09-18.json",
+  "csv": "EF_output_2026-10-16.csv",
+  "report": "report_2026-10-16.json",
   "reportHtml": "report.html",
   "hasUpdates": true,
   "attachments": [
@@ -14,18 +14,18 @@
       "sourceUrl": "https://doe.gov.ph/announcements/national-grid-emission-factor-2019-202"
     },
     {
+      "resourceId": "10",
+      "country": "印度",
+      "filename": "CO2_Database_V_21.0.txt",
+      "path": "attachments/10_印度/CO2_Database_V_21.0.txt",
+      "sourceUrl": "https://cea.nic.in/wp-content/uploads/baseline/2025/12/CO2_Database_V_21.0.xlsx"
+    },
+    {
       "resourceId": "22",
       "country": "加拿大",
       "filename": "Download the alternative format.pdf",
       "path": "attachments/22_加拿大/Download the alternative format.pdf",
       "sourceUrl": "https://publications.gc.ca/collections/collection_2026/eccc/En84-294-2026-eng.pdf"
-    },
-    {
-      "resourceId": "22",
-      "country": "加拿大",
-      "filename": "Chapter 6_ quantifying greenhouse gas sources and sinks in managed forest systems.pdf",
-      "path": "attachments/22_加拿大/Chapter 6_ quantifying greenhouse gas sources and sinks in managed forest systems.pdf",
-      "sourceUrl": "https://www.usda.gov/sites/default/files/documents/USDATB1939_07072014.pdf"
     }
   ]
 }
