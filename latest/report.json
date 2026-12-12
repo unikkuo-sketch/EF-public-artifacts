@@ -1,10 +1,10 @@
 {
-  "runAt": "2026-10-16T15:56:46.735Z",
+  "runAt": "2026-12-12T04:11:55.866Z",
   "biweeklySlot": true,
   "skippedBiweekly": false,
   "hasUpdates": true,
-  "needsReviewCount": 2,
-  "discoveryAlertCount": 0,
+  "needsReviewCount": 1,
+  "discoveryAlertCount": 2,
   "results": [
     {
       "resource": {
@@ -17,13 +17,13 @@
         "currentDataYear": "2024"
       },
       "status": "auto",
-      "hasUpdate": false,
+      "hasUpdate": true,
       "parsed": {
-        "contentHash": "0a2668e4d109ca83",
-        "html": "[4261 bytes omitted]",
-        "detectedDataYear": "2024",
-        "detectedFactor": 0.027,
-        "announcementYear": 2025,
+        "contentHash": "e7f4af6fe3ba1a92",
+        "html": "[4382 bytes omitted]",
+        "detectedDataYear": "2025",
+        "detectedFactor": 0.024,
+        "announcementYear": 2026,
         "sourceOrg": "European Environment Agency, European Union",
         "confidence": "high"
       },
@@ -31,34 +31,44 @@
         {
           "id": "",
           "greenhouseGas": "CO2",
-          "displayNameZh": "芬蘭國家電力係數-2024年",
-          "displayNameEn": "Finland Electricity-2024",
-          "emissionFactor": "0.027",
+          "displayNameZh": "芬蘭國家電力係數-2025年",
+          "displayNameEn": "Finland Electricity-2025",
+          "emissionFactor": "0.024",
           "unitDenominator": "度(kWh)",
           "unitNumerator": "公斤(kg)",
-          "announcementYear": "2025",
+          "announcementYear": "2026",
           "source": "European Environment Agency, European Union",
           "regionCode": "FI",
           "lifecycleScope": "大門到大門",
-          "inventoryStart": "2024/1/1",
-          "inventoryEnd": "2024/12/31",
+          "inventoryStart": "2025/1/1",
+          "inventoryEnd": "2025/12/31",
           "techDescZh": "取自European Environment Agency, European Union公告之國家電力係數",
           "techDescEn": "Taken from European Environment Agency (EEA) Greenhouse gas emissions intensity of electricity generation",
           "exclusions": "",
           "notes": ""
         }
       ],
-      "resourceYearUpdate": null,
+      "resourceYearUpdate": "2025",
       "discovery": {
         "url": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
         "title": "Greenhouse gas emission intensity of electricity generation, country level",
-        "publishedAt": "2025-11-06T08:36:41+00:00",
+        "publishedAt": "2026-10-14T14:50:00+00:00",
         "method": "plone_search",
-        "contentHash": "0a2668e4d109ca83",
+        "contentHash": "e7f4af6fe3ba1a92",
         "detectedYears": [
-          2025
+          2026
         ]
-      }
+      },
+      "savedAttachments": [
+        {
+          "resourceId": "12",
+          "country": "芬蘭",
+          "filename": "eea_2026.csv",
+          "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-12-12/12_芬蘭/eea_2026.csv",
+          "sourceUrl": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
+          "format": "csv"
+        }
+      ]
     },
     {
       "resource": {
@@ -71,13 +81,13 @@
         "currentDataYear": "2024"
       },
       "status": "auto",
-      "hasUpdate": false,
+      "hasUpdate": true,
       "parsed": {
-        "contentHash": "0a2668e4d109ca83",
-        "html": "[4261 bytes omitted]",
-        "detectedDataYear": "2024",
-        "detectedFactor": 0.006,
-        "announcementYear": 2025,
+        "contentHash": "e7f4af6fe3ba1a92",
+        "html": "[4382 bytes omitted]",
+        "detectedDataYear": "2025",
+        "detectedFactor": 0.007,
+        "announcementYear": 2026,
         "sourceOrg": "European Environment Agency, European Union",
         "confidence": "high"
       },
@@ -85,34 +95,44 @@
         {
           "id": "",
           "greenhouseGas": "CO2",
-          "displayNameZh": "瑞典國家電力係數-2024年",
-          "displayNameEn": "Sweden Electricity-2024",
-          "emissionFactor": "0.006",
+          "displayNameZh": "瑞典國家電力係數-2025年",
+          "displayNameEn": "Sweden Electricity-2025",
+          "emissionFactor": "0.007",
           "unitDenominator": "度(kWh)",
           "unitNumerator": "公斤(kg)",
-          "announcementYear": "2025",
+          "announcementYear": "2026",
           "source": "European Environment Agency, European Union",
           "regionCode": "SE",
           "lifecycleScope": "大門到大門",
-          "inventoryStart": "2024/1/1",
-          "inventoryEnd": "2024/12/31",
+          "inventoryStart": "2025/1/1",
+          "inventoryEnd": "2025/12/31",
           "techDescZh": "取自European Environment Agency, European Union公告之國家電力係數",
           "techDescEn": "Taken from European Environment Agency (EEA) Greenhouse gas emissions intensity of electricity generation",
           "exclusions": "",
           "notes": ""
         }
       ],
-      "resourceYearUpdate": null,
+      "resourceYearUpdate": "2025",
       "discovery": {
         "url": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
         "title": "Greenhouse gas emission intensity of electricity generation, country level",
-        "publishedAt": "2025-11-06T08:36:41+00:00",
+        "publishedAt": "2026-10-14T14:50:00+00:00",
         "method": "plone_search",
-        "contentHash": "0a2668e4d109ca83",
+        "contentHash": "e7f4af6fe3ba1a92",
         "detectedYears": [
-          2025
+          2026
         ]
-      }
+      },
+      "savedAttachments": [
+        {
+          "resourceId": "13",
+          "country": "瑞典",
+          "filename": "eea_2026.csv",
+          "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-12-12/13_瑞典/eea_2026.csv",
+          "sourceUrl": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
+          "format": "csv"
+        }
+      ]
     },
     {
       "resource": {
@@ -125,13 +145,13 @@
         "currentDataYear": "2024"
       },
       "status": "auto",
-      "hasUpdate": false,
+      "hasUpdate": true,
       "parsed": {
-        "contentHash": "0a2668e4d109ca83",
-        "html": "[4261 bytes omitted]",
-        "detectedDataYear": "2024",
+        "contentHash": "e7f4af6fe3ba1a92",
+        "html": "[4382 bytes omitted]",
+        "detectedDataYear": "2025",
         "detectedFactor": 0.291,
-        "announcementYear": 2025,
+        "announcementYear": 2026,
         "sourceOrg": "European Environment Agency, European Union",
         "confidence": "high"
       },
@@ -139,34 +159,44 @@
         {
           "id": "",
           "greenhouseGas": "CO2",
-          "displayNameZh": "德國國家電力係數-2024年",
-          "displayNameEn": "Germany Electricity-2024",
+          "displayNameZh": "德國國家電力係數-2025年",
+          "displayNameEn": "Germany Electricity-2025",
           "emissionFactor": "0.291",
           "unitDenominator": "度(kWh)",
           "unitNumerator": "公斤(kg)",
-          "announcementYear": "2025",
+          "announcementYear": "2026",
           "source": "European Environment Agency, European Union",
           "regionCode": "DE",
           "lifecycleScope": "大門到大門",
-          "inventoryStart": "2024/1/1",
-          "inventoryEnd": "2024/12/31",
+          "inventoryStart": "2025/1/1",
+          "inventoryEnd": "2025/12/31",
           "techDescZh": "取自European Environment Agency, European Union公告之國家電力係數",
           "techDescEn": "Taken from European Environment Agency (EEA) Greenhouse gas emissions intensity of electricity generation",
           "exclusions": "",
           "notes": ""
         }
       ],
-      "resourceYearUpdate": null,
+      "resourceYearUpdate": "2025",
       "discovery": {
         "url": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
         "title": "Greenhouse gas emission intensity of electricity generation, country level",
-        "publishedAt": "2025-11-06T08:36:41+00:00",
+        "publishedAt": "2026-10-14T14:50:00+00:00",
         "method": "plone_search",
-        "contentHash": "0a2668e4d109ca83",
+        "contentHash": "e7f4af6fe3ba1a92",
         "detectedYears": [
-          2025
+          2026
         ]
-      }
+      },
+      "savedAttachments": [
+        {
+          "resourceId": "14",
+          "country": "德國",
+          "filename": "eea_2026.csv",
+          "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-12-12/14_德國/eea_2026.csv",
+          "sourceUrl": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
+          "format": "csv"
+        }
+      ]
     },
     {
       "resource": {
@@ -179,13 +209,13 @@
         "currentDataYear": "2024"
       },
       "status": "auto",
-      "hasUpdate": false,
+      "hasUpdate": true,
       "parsed": {
-        "contentHash": "0a2668e4d109ca83",
-        "html": "[4261 bytes omitted]",
-        "detectedDataYear": "2024",
-        "detectedFactor": 0.245,
-        "announcementYear": 2025,
+        "contentHash": "e7f4af6fe3ba1a92",
+        "html": "[4382 bytes omitted]",
+        "detectedDataYear": "2025",
+        "detectedFactor": 0.238,
+        "announcementYear": 2026,
         "sourceOrg": "European Environment Agency, European Union",
         "confidence": "high"
       },
@@ -193,34 +223,44 @@
         {
           "id": "",
           "greenhouseGas": "CO2",
-          "displayNameZh": "荷蘭國家電力係數-2024年",
-          "displayNameEn": "Netherlands Electricity-2024",
-          "emissionFactor": "0.245",
+          "displayNameZh": "荷蘭國家電力係數-2025年",
+          "displayNameEn": "Netherlands Electricity-2025",
+          "emissionFactor": "0.238",
           "unitDenominator": "度(kWh)",
           "unitNumerator": "公斤(kg)",
-          "announcementYear": "2025",
+          "announcementYear": "2026",
           "source": "European Environment Agency, European Union",
           "regionCode": "NL",
           "lifecycleScope": "大門到大門",
-          "inventoryStart": "2024/1/1",
-          "inventoryEnd": "2024/12/31",
+          "inventoryStart": "2025/1/1",
+          "inventoryEnd": "2025/12/31",
           "techDescZh": "取自European Environment Agency, European Union公告之國家電力係數",
           "techDescEn": "Taken from European Environment Agency (EEA) Greenhouse gas emissions intensity of electricity generation",
           "exclusions": "",
           "notes": ""
         }
       ],
-      "resourceYearUpdate": null,
+      "resourceYearUpdate": "2025",
       "discovery": {
         "url": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
         "title": "Greenhouse gas emission intensity of electricity generation, country level",
-        "publishedAt": "2025-11-06T08:36:41+00:00",
+        "publishedAt": "2026-10-14T14:50:00+00:00",
         "method": "plone_search",
-        "contentHash": "0a2668e4d109ca83",
+        "contentHash": "e7f4af6fe3ba1a92",
         "detectedYears": [
-          2025
+          2026
         ]
-      }
+      },
+      "savedAttachments": [
+        {
+          "resourceId": "16",
+          "country": "荷蘭",
+          "filename": "eea_2026.csv",
+          "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-12-12/16_荷蘭/eea_2026.csv",
+          "sourceUrl": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
+          "format": "csv"
+        }
+      ]
     },
     {
       "resource": {
@@ -233,13 +273,13 @@
         "currentDataYear": "2024"
       },
       "status": "auto",
-      "hasUpdate": false,
+      "hasUpdate": true,
       "parsed": {
-        "contentHash": "0a2668e4d109ca83",
-        "html": "[4261 bytes omitted]",
-        "detectedDataYear": "2024",
-        "detectedFactor": 0.036,
-        "announcementYear": 2025,
+        "contentHash": "e7f4af6fe3ba1a92",
+        "html": "[4382 bytes omitted]",
+        "detectedDataYear": "2025",
+        "detectedFactor": 0.035,
+        "announcementYear": 2026,
         "sourceOrg": "European Environment Agency, European Union",
         "confidence": "high"
       },
@@ -247,34 +287,44 @@
         {
           "id": "",
           "greenhouseGas": "CO2",
-          "displayNameZh": "法國國家電力係數-2024年",
-          "displayNameEn": "France Electricity-2024",
-          "emissionFactor": "0.036",
+          "displayNameZh": "法國國家電力係數-2025年",
+          "displayNameEn": "France Electricity-2025",
+          "emissionFactor": "0.035",
           "unitDenominator": "度(kWh)",
           "unitNumerator": "公斤(kg)",
-          "announcementYear": "2025",
+          "announcementYear": "2026",
           "source": "European Environment Agency, European Union",
           "regionCode": "FR",
           "lifecycleScope": "大門到大門",
-          "inventoryStart": "2024/1/1",
-          "inventoryEnd": "2024/12/31",
+          "inventoryStart": "2025/1/1",
+          "inventoryEnd": "2025/12/31",
           "techDescZh": "取自European Environment Agency, European Union公告之國家電力係數",
           "techDescEn": "Taken from European Environment Agency (EEA) Greenhouse gas emissions intensity of electricity generation",
           "exclusions": "",
           "notes": ""
         }
       ],
-      "resourceYearUpdate": null,
+      "resourceYearUpdate": "2025",
       "discovery": {
         "url": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
         "title": "Greenhouse gas emission intensity of electricity generation, country level",
-        "publishedAt": "2025-11-06T08:36:41+00:00",
+        "publishedAt": "2026-10-14T14:50:00+00:00",
         "method": "plone_search",
-        "contentHash": "0a2668e4d109ca83",
+        "contentHash": "e7f4af6fe3ba1a92",
         "detectedYears": [
-          2025
+          2026
         ]
-      }
+      },
+      "savedAttachments": [
+        {
+          "resourceId": "17",
+          "country": "法國",
+          "filename": "eea_2026.csv",
+          "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-12-12/17_法國/eea_2026.csv",
+          "sourceUrl": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
+          "format": "csv"
+        }
+      ]
     },
     {
       "resource": {
@@ -287,13 +337,13 @@
         "currentDataYear": "2024"
       },
       "status": "auto",
-      "hasUpdate": false,
+      "hasUpdate": true,
       "parsed": {
-        "contentHash": "0a2668e4d109ca83",
-        "html": "[4261 bytes omitted]",
-        "detectedDataYear": "2024",
-        "detectedFactor": 0.206,
-        "announcementYear": 2025,
+        "contentHash": "e7f4af6fe3ba1a92",
+        "html": "[4382 bytes omitted]",
+        "detectedDataYear": "2025",
+        "detectedFactor": 0.192,
+        "announcementYear": 2026,
         "sourceOrg": "European Environment Agency, European Union",
         "confidence": "high"
       },
@@ -301,34 +351,44 @@
         {
           "id": "",
           "greenhouseGas": "CO2",
-          "displayNameZh": "義大利國家電力係數-2024年",
-          "displayNameEn": "Italy Electricity-2024",
-          "emissionFactor": "0.206",
+          "displayNameZh": "義大利國家電力係數-2025年",
+          "displayNameEn": "Italy Electricity-2025",
+          "emissionFactor": "0.192",
           "unitDenominator": "度(kWh)",
           "unitNumerator": "公斤(kg)",
-          "announcementYear": "2025",
+          "announcementYear": "2026",
           "source": "European Environment Agency, European Union",
           "regionCode": "IT",
           "lifecycleScope": "大門到大門",
-          "inventoryStart": "2024/1/1",
-          "inventoryEnd": "2024/12/31",
+          "inventoryStart": "2025/1/1",
+          "inventoryEnd": "2025/12/31",
           "techDescZh": "取自European Environment Agency, European Union公告之國家電力係數",
           "techDescEn": "Taken from European Environment Agency (EEA) Greenhouse gas emissions intensity of electricity generation",
           "exclusions": "",
           "notes": ""
         }
       ],
-      "resourceYearUpdate": null,
+      "resourceYearUpdate": "2025",
       "discovery": {
         "url": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
         "title": "Greenhouse gas emission intensity of electricity generation, country level",
-        "publishedAt": "2025-11-06T08:36:41+00:00",
+        "publishedAt": "2026-10-14T14:50:00+00:00",
         "method": "plone_search",
-        "contentHash": "0a2668e4d109ca83",
+        "contentHash": "e7f4af6fe3ba1a92",
         "detectedYears": [
-          2025
+          2026
         ]
-      }
+      },
+      "savedAttachments": [
+        {
+          "resourceId": "19",
+          "country": "義大利",
+          "filename": "eea_2026.csv",
+          "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-12-12/19_義大利/eea_2026.csv",
+          "sourceUrl": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
+          "format": "csv"
+        }
+      ]
     },
     {
       "resource": {
@@ -341,13 +401,13 @@
         "currentDataYear": "2024"
       },
       "status": "auto",
-      "hasUpdate": false,
+      "hasUpdate": true,
       "parsed": {
-        "contentHash": "0a2668e4d109ca83",
-        "html": "[4261 bytes omitted]",
-        "detectedDataYear": "2024",
-        "detectedFactor": 0.566,
-        "announcementYear": 2025,
+        "contentHash": "e7f4af6fe3ba1a92",
+        "html": "[4382 bytes omitted]",
+        "detectedDataYear": "2025",
+        "detectedFactor": 0.54,
+        "announcementYear": 2026,
         "sourceOrg": "European Environment Agency, European Union",
         "confidence": "high"
       },
@@ -355,34 +415,44 @@
         {
           "id": "",
           "greenhouseGas": "CO2",
-          "displayNameZh": "波蘭國家電力係數-2024年",
-          "displayNameEn": "Poland Electricity-2024",
-          "emissionFactor": "0.566",
+          "displayNameZh": "波蘭國家電力係數-2025年",
+          "displayNameEn": "Poland Electricity-2025",
+          "emissionFactor": "0.54",
           "unitDenominator": "度(kWh)",
           "unitNumerator": "公斤(kg)",
-          "announcementYear": "2025",
+          "announcementYear": "2026",
           "source": "European Environment Agency, European Union",
           "regionCode": "PL",
           "lifecycleScope": "大門到大門",
-          "inventoryStart": "2024/1/1",
-          "inventoryEnd": "2024/12/31",
+          "inventoryStart": "2025/1/1",
+          "inventoryEnd": "2025/12/31",
           "techDescZh": "取自European Environment Agency, European Union公告之國家電力係數",
           "techDescEn": "Taken from European Environment Agency (EEA) Greenhouse gas emissions intensity of electricity generation",
           "exclusions": "",
           "notes": ""
         }
       ],
-      "resourceYearUpdate": null,
+      "resourceYearUpdate": "2025",
       "discovery": {
         "url": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
         "title": "Greenhouse gas emission intensity of electricity generation, country level",
-        "publishedAt": "2025-11-06T08:36:41+00:00",
+        "publishedAt": "2026-10-14T14:50:00+00:00",
         "method": "plone_search",
-        "contentHash": "0a2668e4d109ca83",
+        "contentHash": "e7f4af6fe3ba1a92",
         "detectedYears": [
-          2025
+          2026
         ]
-      }
+      },
+      "savedAttachments": [
+        {
+          "resourceId": "23",
+          "country": "波蘭",
+          "filename": "eea_2026.csv",
+          "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-12-12/23_波蘭/eea_2026.csv",
+          "sourceUrl": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
+          "format": "csv"
+        }
+      ]
     },
     {
       "resource": {
@@ -395,13 +465,13 @@
         "currentDataYear": "2024"
       },
       "status": "auto",
-      "hasUpdate": false,
+      "hasUpdate": true,
       "parsed": {
-        "contentHash": "0a2668e4d109ca83",
-        "html": "[4261 bytes omitted]",
-        "detectedDataYear": "2024",
-        "detectedFactor": 0.061,
-        "announcementYear": 2025,
+        "contentHash": "e7f4af6fe3ba1a92",
+        "html": "[4382 bytes omitted]",
+        "detectedDataYear": "2025",
+        "detectedFactor": 0.04,
+        "announcementYear": 2026,
         "sourceOrg": "European Environment Agency, European Union",
         "confidence": "high"
       },
@@ -409,34 +479,44 @@
         {
           "id": "",
           "greenhouseGas": "CO2",
-          "displayNameZh": "立陶宛國家電力係數-2024年",
-          "displayNameEn": "Lithuania Electricity-2024",
-          "emissionFactor": "0.061",
+          "displayNameZh": "立陶宛國家電力係數-2025年",
+          "displayNameEn": "Lithuania Electricity-2025",
+          "emissionFactor": "0.04",
           "unitDenominator": "度(kWh)",
           "unitNumerator": "公斤(kg)",
-          "announcementYear": "2025",
+          "announcementYear": "2026",
           "source": "European Environment Agency, European Union",
           "regionCode": "LT",
           "lifecycleScope": "大門到大門",
-          "inventoryStart": "2024/1/1",
-          "inventoryEnd": "2024/12/31",
+          "inventoryStart": "2025/1/1",
+          "inventoryEnd": "2025/12/31",
           "techDescZh": "取自European Environment Agency, European Union公告之國家電力係數",
           "techDescEn": "Taken from European Environment Agency (EEA) Greenhouse gas emissions intensity of electricity generation",
           "exclusions": "",
           "notes": ""
         }
       ],
-      "resourceYearUpdate": null,
+      "resourceYearUpdate": "2025",
       "discovery": {
         "url": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
         "title": "Greenhouse gas emission intensity of electricity generation, country level",
-        "publishedAt": "2025-11-06T08:36:41+00:00",
+        "publishedAt": "2026-10-14T14:50:00+00:00",
         "method": "plone_search",
-        "contentHash": "0a2668e4d109ca83",
+        "contentHash": "e7f4af6fe3ba1a92",
         "detectedYears": [
-          2025
+          2026
         ]
-      }
+      },
+      "savedAttachments": [
+        {
+          "resourceId": "24",
+          "country": "立陶宛",
+          "filename": "eea_2026.csv",
+          "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-12-12/24_立陶宛/eea_2026.csv",
+          "sourceUrl": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
+          "format": "csv"
+        }
+      ]
     },
     {
       "resource": {
@@ -449,13 +529,13 @@
         "currentDataYear": "2024"
       },
       "status": "auto",
-      "hasUpdate": false,
+      "hasUpdate": true,
       "parsed": {
-        "contentHash": "0a2668e4d109ca83",
-        "html": "[4261 bytes omitted]",
-        "detectedDataYear": "2024",
-        "detectedFactor": 0.035,
-        "announcementYear": 2025,
+        "contentHash": "e7f4af6fe3ba1a92",
+        "html": "[4382 bytes omitted]",
+        "detectedDataYear": "2025",
+        "detectedFactor": 0.031,
+        "announcementYear": 2026,
         "sourceOrg": "European Environment Agency, European Union",
         "confidence": "high"
       },
@@ -463,34 +543,44 @@
         {
           "id": "",
           "greenhouseGas": "CO2",
-          "displayNameZh": "盧森堡國家電力係數-2024年",
-          "displayNameEn": "Luxembourg Electricity-2024",
-          "emissionFactor": "0.035",
+          "displayNameZh": "盧森堡國家電力係數-2025年",
+          "displayNameEn": "Luxembourg Electricity-2025",
+          "emissionFactor": "0.031",
           "unitDenominator": "度(kWh)",
           "unitNumerator": "公斤(kg)",
-          "announcementYear": "2025",
+          "announcementYear": "2026",
           "source": "European Environment Agency, European Union",
           "regionCode": "LU",
           "lifecycleScope": "大門到大門",
-          "inventoryStart": "2024/1/1",
-          "inventoryEnd": "2024/12/31",
+          "inventoryStart": "2025/1/1",
+          "inventoryEnd": "2025/12/31",
           "techDescZh": "取自European Environment Agency, European Union公告之國家電力係數",
           "techDescEn": "Taken from European Environment Agency (EEA) Greenhouse gas emissions intensity of electricity generation",
           "exclusions": "",
           "notes": ""
         }
       ],
-      "resourceYearUpdate": null,
+      "resourceYearUpdate": "2025",
       "discovery": {
         "url": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
         "title": "Greenhouse gas emission intensity of electricity generation, country level",
-        "publishedAt": "2025-11-06T08:36:41+00:00",
+        "publishedAt": "2026-10-14T14:50:00+00:00",
         "method": "plone_search",
-        "contentHash": "0a2668e4d109ca83",
+        "contentHash": "e7f4af6fe3ba1a92",
         "detectedYears": [
-          2025
+          2026
         ]
-      }
+      },
+      "savedAttachments": [
+        {
+          "resourceId": "25",
+          "country": "盧森堡",
+          "filename": "eea_2026.csv",
+          "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-12-12/25_盧森堡/eea_2026.csv",
+          "sourceUrl": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
+          "format": "csv"
+        }
+      ]
     },
     {
       "resource": {
@@ -503,13 +593,13 @@
         "currentDataYear": "2024"
       },
       "status": "auto",
-      "hasUpdate": false,
+      "hasUpdate": true,
       "parsed": {
-        "contentHash": "0a2668e4d109ca83",
-        "html": "[4261 bytes omitted]",
-        "detectedDataYear": "2024",
-        "detectedFactor": 0.053,
-        "announcementYear": 2025,
+        "contentHash": "e7f4af6fe3ba1a92",
+        "html": "[4382 bytes omitted]",
+        "detectedDataYear": "2025",
+        "detectedFactor": 0.062,
+        "announcementYear": 2026,
         "sourceOrg": "European Environment Agency, European Union",
         "confidence": "high"
       },
@@ -517,34 +607,44 @@
         {
           "id": "",
           "greenhouseGas": "CO2",
-          "displayNameZh": "奧地利國家電力係數-2024年",
-          "displayNameEn": "Austria Electricity-2024",
-          "emissionFactor": "0.053",
+          "displayNameZh": "奧地利國家電力係數-2025年",
+          "displayNameEn": "Austria Electricity-2025",
+          "emissionFactor": "0.062",
           "unitDenominator": "度(kWh)",
           "unitNumerator": "公斤(kg)",
-          "announcementYear": "2025",
+          "announcementYear": "2026",
           "source": "European Environment Agency, European Union",
           "regionCode": "AT",
           "lifecycleScope": "大門到大門",
-          "inventoryStart": "2024/1/1",
-          "inventoryEnd": "2024/12/31",
+          "inventoryStart": "2025/1/1",
+          "inventoryEnd": "2025/12/31",
           "techDescZh": "取自European Environment Agency, European Union公告之國家電力係數",
           "techDescEn": "Taken from European Environment Agency (EEA) Greenhouse gas emissions intensity of electricity generation",
           "exclusions": "",
           "notes": ""
         }
       ],
-      "resourceYearUpdate": null,
+      "resourceYearUpdate": "2025",
       "discovery": {
         "url": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
         "title": "Greenhouse gas emission intensity of electricity generation, country level",
-        "publishedAt": "2025-11-06T08:36:41+00:00",
+        "publishedAt": "2026-10-14T14:50:00+00:00",
         "method": "plone_search",
-        "contentHash": "0a2668e4d109ca83",
+        "contentHash": "e7f4af6fe3ba1a92",
         "detectedYears": [
-          2025
+          2026
         ]
-      }
+      },
+      "savedAttachments": [
+        {
+          "resourceId": "26",
+          "country": "奧地利",
+          "filename": "eea_2026.csv",
+          "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-12-12/26_奧地利/eea_2026.csv",
+          "sourceUrl": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
+          "format": "csv"
+        }
+      ]
     },
     {
       "resource": {
@@ -557,13 +657,13 @@
         "currentDataYear": "2024"
       },
       "status": "auto",
-      "hasUpdate": false,
+      "hasUpdate": true,
       "parsed": {
-        "contentHash": "0a2668e4d109ca83",
-        "html": "[4261 bytes omitted]",
-        "detectedDataYear": "2024",
-        "detectedFactor": 0.082,
-        "announcementYear": 2025,
+        "contentHash": "e7f4af6fe3ba1a92",
+        "html": "[4382 bytes omitted]",
+        "detectedDataYear": "2025",
+        "detectedFactor": 0.069,
+        "announcementYear": 2026,
         "sourceOrg": "European Environment Agency, European Union",
         "confidence": "high"
       },
@@ -571,34 +671,44 @@
         {
           "id": "",
           "greenhouseGas": "CO2",
-          "displayNameZh": "葡萄牙國家電力係數-2024年",
-          "displayNameEn": "Portugal Electricity-2024",
-          "emissionFactor": "0.082",
+          "displayNameZh": "葡萄牙國家電力係數-2025年",
+          "displayNameEn": "Portugal Electricity-2025",
+          "emissionFactor": "0.069",
           "unitDenominator": "度(kWh)",
           "unitNumerator": "公斤(kg)",
-          "announcementYear": "2025",
+          "announcementYear": "2026",
           "source": "European Environment Agency, European Union",
           "regionCode": "PT",
           "lifecycleScope": "大門到大門",
-          "inventoryStart": "2024/1/1",
-          "inventoryEnd": "2024/12/31",
+          "inventoryStart": "2025/1/1",
+          "inventoryEnd": "2025/12/31",
           "techDescZh": "取自European Environment Agency, European Union公告之國家電力係數",
           "techDescEn": "Taken from European Environment Agency (EEA) Greenhouse gas emissions intensity of electricity generation",
           "exclusions": "",
           "notes": ""
         }
       ],
-      "resourceYearUpdate": null,
+      "resourceYearUpdate": "2025",
       "discovery": {
         "url": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
         "title": "Greenhouse gas emission intensity of electricity generation, country level",
-        "publishedAt": "2025-11-06T08:36:41+00:00",
+        "publishedAt": "2026-10-14T14:50:00+00:00",
         "method": "plone_search",
-        "contentHash": "0a2668e4d109ca83",
+        "contentHash": "e7f4af6fe3ba1a92",
         "detectedYears": [
-          2025
+          2026
         ]
-      }
+      },
+      "savedAttachments": [
+        {
+          "resourceId": "27",
+          "country": "葡萄牙",
+          "filename": "eea_2026.csv",
+          "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-12-12/27_葡萄牙/eea_2026.csv",
+          "sourceUrl": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
+          "format": "csv"
+        }
+      ]
     },
     {
       "resource": {
@@ -611,13 +721,13 @@
         "currentDataYear": "2024"
       },
       "status": "auto",
-      "hasUpdate": false,
+      "hasUpdate": true,
       "parsed": {
-        "contentHash": "0a2668e4d109ca83",
-        "html": "[4261 bytes omitted]",
-        "detectedDataYear": "2024",
-        "detectedFactor": 0.059,
-        "announcementYear": 2025,
+        "contentHash": "e7f4af6fe3ba1a92",
+        "html": "[4382 bytes omitted]",
+        "detectedDataYear": "2025",
+        "detectedFactor": 0.064,
+        "announcementYear": 2026,
         "sourceOrg": "European Environment Agency, European Union",
         "confidence": "high"
       },
@@ -625,34 +735,44 @@
         {
           "id": "",
           "greenhouseGas": "CO2",
-          "displayNameZh": "斯洛伐克國家電力係數-2024年",
-          "displayNameEn": "Slovakia Electricity-2024",
-          "emissionFactor": "0.059",
+          "displayNameZh": "斯洛伐克國家電力係數-2025年",
+          "displayNameEn": "Slovakia Electricity-2025",
+          "emissionFactor": "0.064",
           "unitDenominator": "度(kWh)",
           "unitNumerator": "公斤(kg)",
-          "announcementYear": "2025",
+          "announcementYear": "2026",
           "source": "European Environment Agency, European Union",
           "regionCode": "SK",
           "lifecycleScope": "大門到大門",
-          "inventoryStart": "2024/1/1",
-          "inventoryEnd": "2024/12/31",
+          "inventoryStart": "2025/1/1",
+          "inventoryEnd": "2025/12/31",
           "techDescZh": "取自European Environment Agency, European Union公告之國家電力係數",
           "techDescEn": "Taken from European Environment Agency (EEA) Greenhouse gas emissions intensity of electricity generation",
           "exclusions": "",
           "notes": ""
         }
       ],
-      "resourceYearUpdate": null,
+      "resourceYearUpdate": "2025",
       "discovery": {
         "url": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
         "title": "Greenhouse gas emission intensity of electricity generation, country level",
-        "publishedAt": "2025-11-06T08:36:41+00:00",
+        "publishedAt": "2026-10-14T14:50:00+00:00",
         "method": "plone_search",
-        "contentHash": "0a2668e4d109ca83",
+        "contentHash": "e7f4af6fe3ba1a92",
         "detectedYears": [
-          2025
+          2026
         ]
-      }
+      },
+      "savedAttachments": [
+        {
+          "resourceId": "28",
+          "country": "斯洛伐克",
+          "filename": "eea_2026.csv",
+          "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-12-12/28_斯洛伐克/eea_2026.csv",
+          "sourceUrl": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
+          "format": "csv"
+        }
+      ]
     },
     {
       "resource": {
@@ -665,13 +785,13 @@
         "currentDataYear": "2024"
       },
       "status": "auto",
-      "hasUpdate": false,
+      "hasUpdate": true,
       "parsed": {
-        "contentHash": "0a2668e4d109ca83",
-        "html": "[4261 bytes omitted]",
-        "detectedDataYear": "2024",
-        "detectedFactor": 0.064,
-        "announcementYear": 2025,
+        "contentHash": "e7f4af6fe3ba1a92",
+        "html": "[4382 bytes omitted]",
+        "detectedDataYear": "2025",
+        "detectedFactor": 0.076,
+        "announcementYear": 2026,
         "sourceOrg": "European Environment Agency, European Union",
         "confidence": "high"
       },
@@ -679,34 +799,44 @@
         {
           "id": "",
           "greenhouseGas": "CO2",
-          "displayNameZh": "丹麥國家電力係數-2024年",
-          "displayNameEn": "Denmark Electricity-2024",
-          "emissionFactor": "0.064",
+          "displayNameZh": "丹麥國家電力係數-2025年",
+          "displayNameEn": "Denmark Electricity-2025",
+          "emissionFactor": "0.076",
           "unitDenominator": "度(kWh)",
           "unitNumerator": "公斤(kg)",
-          "announcementYear": "2025",
+          "announcementYear": "2026",
           "source": "European Environment Agency, European Union",
           "regionCode": "DK",
           "lifecycleScope": "大門到大門",
-          "inventoryStart": "2024/1/1",
-          "inventoryEnd": "2024/12/31",
+          "inventoryStart": "2025/1/1",
+          "inventoryEnd": "2025/12/31",
           "techDescZh": "取自European Environment Agency, European Union公告之國家電力係數",
           "techDescEn": "Taken from European Environment Agency (EEA) Greenhouse gas emissions intensity of electricity generation",
           "exclusions": "",
           "notes": ""
         }
       ],
-      "resourceYearUpdate": null,
+      "resourceYearUpdate": "2025",
       "discovery": {
         "url": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
         "title": "Greenhouse gas emission intensity of electricity generation, country level",
-        "publishedAt": "2025-11-06T08:36:41+00:00",
+        "publishedAt": "2026-10-14T14:50:00+00:00",
         "method": "plone_search",
-        "contentHash": "0a2668e4d109ca83",
+        "contentHash": "e7f4af6fe3ba1a92",
         "detectedYears": [
-          2025
+          2026
         ]
-      }
+      },
+      "savedAttachments": [
+        {
+          "resourceId": "29",
+          "country": "丹麥",
+          "filename": "eea_2026.csv",
+          "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-12-12/29_丹麥/eea_2026.csv",
+          "sourceUrl": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
+          "format": "csv"
+        }
+      ]
     },
     {
       "resource": {
@@ -719,13 +849,13 @@
         "currentDataYear": "2024"
       },
       "status": "auto",
-      "hasUpdate": false,
+      "hasUpdate": true,
       "parsed": {
-        "contentHash": "0a2668e4d109ca83",
-        "html": "[4261 bytes omitted]",
-        "detectedDataYear": "2024",
-        "detectedFactor": 0.075,
-        "announcementYear": 2025,
+        "contentHash": "e7f4af6fe3ba1a92",
+        "html": "[4382 bytes omitted]",
+        "detectedDataYear": "2025",
+        "detectedFactor": 0.057,
+        "announcementYear": 2026,
         "sourceOrg": "European Environment Agency, European Union",
         "confidence": "high"
       },
@@ -733,34 +863,44 @@
         {
           "id": "",
           "greenhouseGas": "CO2",
-          "displayNameZh": "拉脫維亞國家電力係數-2024年",
-          "displayNameEn": "Latvia Electricity-2024",
-          "emissionFactor": "0.075",
+          "displayNameZh": "拉脫維亞國家電力係數-2025年",
+          "displayNameEn": "Latvia Electricity-2025",
+          "emissionFactor": "0.057",
           "unitDenominator": "度(kWh)",
           "unitNumerator": "公斤(kg)",
-          "announcementYear": "2025",
+          "announcementYear": "2026",
           "source": "European Environment Agency, European Union",
           "regionCode": "LV",
           "lifecycleScope": "大門到大門",
-          "inventoryStart": "2024/1/1",
-          "inventoryEnd": "2024/12/31",
+          "inventoryStart": "2025/1/1",
+          "inventoryEnd": "2025/12/31",
           "techDescZh": "取自European Environment Agency, European Union公告之國家電力係數",
           "techDescEn": "Taken from European Environment Agency (EEA) Greenhouse gas emissions intensity of electricity generation",
           "exclusions": "",
           "notes": ""
         }
       ],
-      "resourceYearUpdate": null,
+      "resourceYearUpdate": "2025",
       "discovery": {
         "url": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
         "title": "Greenhouse gas emission intensity of electricity generation, country level",
-        "publishedAt": "2025-11-06T08:36:41+00:00",
+        "publishedAt": "2026-10-14T14:50:00+00:00",
         "method": "plone_search",
-        "contentHash": "0a2668e4d109ca83",
+        "contentHash": "e7f4af6fe3ba1a92",
         "detectedYears": [
-          2025
+          2026
         ]
-      }
+      },
+      "savedAttachments": [
+        {
+          "resourceId": "30",
+          "country": "拉脫維亞",
+          "filename": "eea_2026.csv",
+          "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-12-12/30_拉脫維亞/eea_2026.csv",
+          "sourceUrl": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
+          "format": "csv"
+        }
+      ]
     },
     {
       "resource": {
@@ -773,13 +913,13 @@
         "currentDataYear": "2024"
       },
       "status": "auto",
-      "hasUpdate": false,
+      "hasUpdate": true,
       "parsed": {
-        "contentHash": "0a2668e4d109ca83",
-        "html": "[4261 bytes omitted]",
-        "detectedDataYear": "2024",
-        "detectedFactor": 0.125,
-        "announcementYear": 2025,
+        "contentHash": "e7f4af6fe3ba1a92",
+        "html": "[4382 bytes omitted]",
+        "detectedDataYear": "2025",
+        "detectedFactor": 0.116,
+        "announcementYear": 2026,
         "sourceOrg": "European Environment Agency, European Union",
         "confidence": "high"
       },
@@ -787,34 +927,44 @@
         {
           "id": "",
           "greenhouseGas": "CO2",
-          "displayNameZh": "西班牙國家電力係數-2024年",
-          "displayNameEn": "Spain Electricity-2024",
-          "emissionFactor": "0.125",
+          "displayNameZh": "西班牙國家電力係數-2025年",
+          "displayNameEn": "Spain Electricity-2025",
+          "emissionFactor": "0.116",
           "unitDenominator": "度(kWh)",
           "unitNumerator": "公斤(kg)",
-          "announcementYear": "2025",
+          "announcementYear": "2026",
           "source": "European Environment Agency, European Union",
           "regionCode": "ES",
           "lifecycleScope": "大門到大門",
-          "inventoryStart": "2024/1/1",
-          "inventoryEnd": "2024/12/31",
+          "inventoryStart": "2025/1/1",
+          "inventoryEnd": "2025/12/31",
           "techDescZh": "取自European Environment Agency, European Union公告之國家電力係數",
           "techDescEn": "Taken from European Environment Agency (EEA) Greenhouse gas emissions intensity of electricity generation",
           "exclusions": "",
           "notes": ""
         }
       ],
-      "resourceYearUpdate": null,
+      "resourceYearUpdate": "2025",
       "discovery": {
         "url": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
         "title": "Greenhouse gas emission intensity of electricity generation, country level",
-        "publishedAt": "2025-11-06T08:36:41+00:00",
+        "publishedAt": "2026-10-14T14:50:00+00:00",
         "method": "plone_search",
-        "contentHash": "0a2668e4d109ca83",
+        "contentHash": "e7f4af6fe3ba1a92",
         "detectedYears": [
-          2025
+          2026
         ]
-      }
+      },
+      "savedAttachments": [
+        {
+          "resourceId": "31",
+          "country": "西班牙",
+          "filename": "eea_2026.csv",
+          "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-12-12/31_西班牙/eea_2026.csv",
+          "sourceUrl": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
+          "format": "csv"
+        }
+      ]
     },
     {
       "resource": {
@@ -827,13 +977,13 @@
         "currentDataYear": "2024"
       },
       "status": "auto",
-      "hasUpdate": false,
+      "hasUpdate": true,
       "parsed": {
-        "contentHash": "0a2668e4d109ca83",
-        "html": "[4261 bytes omitted]",
-        "detectedDataYear": "2024",
-        "detectedFactor": 0.127,
-        "announcementYear": 2025,
+        "contentHash": "e7f4af6fe3ba1a92",
+        "html": "[4382 bytes omitted]",
+        "detectedDataYear": "2025",
+        "detectedFactor": 0.107,
+        "announcementYear": 2026,
         "sourceOrg": "European Environment Agency, European Union",
         "confidence": "high"
       },
@@ -841,34 +991,44 @@
         {
           "id": "",
           "greenhouseGas": "CO2",
-          "displayNameZh": "匈牙利國家電力係數-2024年",
-          "displayNameEn": "Hungary Electricity-2024",
-          "emissionFactor": "0.127",
+          "displayNameZh": "匈牙利國家電力係數-2025年",
+          "displayNameEn": "Hungary Electricity-2025",
+          "emissionFactor": "0.107",
           "unitDenominator": "度(kWh)",
           "unitNumerator": "公斤(kg)",
-          "announcementYear": "2025",
+          "announcementYear": "2026",
           "source": "European Environment Agency, European Union",
           "regionCode": "HU",
           "lifecycleScope": "大門到大門",
-          "inventoryStart": "2024/1/1",
-          "inventoryEnd": "2024/12/31",
+          "inventoryStart": "2025/1/1",
+          "inventoryEnd": "2025/12/31",
           "techDescZh": "取自European Environment Agency, European Union公告之國家電力係數",
           "techDescEn": "Taken from European Environment Agency (EEA) Greenhouse gas emissions intensity of electricity generation",
           "exclusions": "",
           "notes": ""
         }
       ],
-      "resourceYearUpdate": null,
+      "resourceYearUpdate": "2025",
       "discovery": {
         "url": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
         "title": "Greenhouse gas emission intensity of electricity generation, country level",
-        "publishedAt": "2025-11-06T08:36:41+00:00",
+        "publishedAt": "2026-10-14T14:50:00+00:00",
         "method": "plone_search",
-        "contentHash": "0a2668e4d109ca83",
+        "contentHash": "e7f4af6fe3ba1a92",
         "detectedYears": [
-          2025
+          2026
         ]
-      }
+      },
+      "savedAttachments": [
+        {
+          "resourceId": "32",
+          "country": "匈牙利",
+          "filename": "eea_2026.csv",
+          "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-12-12/32_匈牙利/eea_2026.csv",
+          "sourceUrl": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
+          "format": "csv"
+        }
+      ]
     },
     {
       "resource": {
@@ -881,13 +1041,13 @@
         "currentDataYear": "2024"
       },
       "status": "auto",
-      "hasUpdate": false,
+      "hasUpdate": true,
       "parsed": {
-        "contentHash": "0a2668e4d109ca83",
-        "html": "[4261 bytes omitted]",
-        "detectedDataYear": "2024",
-        "detectedFactor": 0.098,
-        "announcementYear": 2025,
+        "contentHash": "e7f4af6fe3ba1a92",
+        "html": "[4382 bytes omitted]",
+        "detectedDataYear": "2025",
+        "detectedFactor": 0.147,
+        "announcementYear": 2026,
         "sourceOrg": "European Environment Agency, European Union",
         "confidence": "high"
       },
@@ -895,34 +1055,44 @@
         {
           "id": "",
           "greenhouseGas": "CO2",
-          "displayNameZh": "克羅埃西亞國家電力係數-2024年",
-          "displayNameEn": "Croatia Electricity-2024",
-          "emissionFactor": "0.098",
+          "displayNameZh": "克羅埃西亞國家電力係數-2025年",
+          "displayNameEn": "Croatia Electricity-2025",
+          "emissionFactor": "0.147",
           "unitDenominator": "度(kWh)",
           "unitNumerator": "公斤(kg)",
-          "announcementYear": "2025",
+          "announcementYear": "2026",
           "source": "European Environment Agency, European Union",
           "regionCode": "HR",
           "lifecycleScope": "大門到大門",
-          "inventoryStart": "2024/1/1",
-          "inventoryEnd": "2024/12/31",
+          "inventoryStart": "2025/1/1",
+          "inventoryEnd": "2025/12/31",
           "techDescZh": "取自European Environment Agency, European Union公告之國家電力係數",
           "techDescEn": "Taken from European Environment Agency (EEA) Greenhouse gas emissions intensity of electricity generation",
           "exclusions": "",
           "notes": ""
         }
       ],
-      "resourceYearUpdate": null,
+      "resourceYearUpdate": "2025",
       "discovery": {
         "url": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
         "title": "Greenhouse gas emission intensity of electricity generation, country level",
-        "publishedAt": "2025-11-06T08:36:41+00:00",
+        "publishedAt": "2026-10-14T14:50:00+00:00",
         "method": "plone_search",
-        "contentHash": "0a2668e4d109ca83",
+        "contentHash": "e7f4af6fe3ba1a92",
         "detectedYears": [
-          2025
+          2026
         ]
-      }
+      },
+      "savedAttachments": [
+        {
+          "resourceId": "33",
+          "country": "克羅埃西亞",
+          "filename": "eea_2026.csv",
+          "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-12-12/33_克羅埃西亞/eea_2026.csv",
+          "sourceUrl": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
+          "format": "csv"
+        }
+      ]
     },
     {
       "resource": {
@@ -935,13 +1105,13 @@
         "currentDataYear": "2024"
       },
       "status": "auto",
-      "hasUpdate": false,
+      "hasUpdate": true,
       "parsed": {
-        "contentHash": "0a2668e4d109ca83",
-        "html": "[4261 bytes omitted]",
-        "detectedDataYear": "2024",
-        "detectedFactor": 0.155,
-        "announcementYear": 2025,
+        "contentHash": "e7f4af6fe3ba1a92",
+        "html": "[4382 bytes omitted]",
+        "detectedDataYear": "2025",
+        "detectedFactor": 0.16,
+        "announcementYear": 2026,
         "sourceOrg": "European Environment Agency, European Union",
         "confidence": "high"
       },
@@ -949,34 +1119,44 @@
         {
           "id": "",
           "greenhouseGas": "CO2",
-          "displayNameZh": "比利時國家電力係數-2024年",
-          "displayNameEn": "Belgium Electricity-2024",
-          "emissionFactor": "0.155",
+          "displayNameZh": "比利時國家電力係數-2025年",
+          "displayNameEn": "Belgium Electricity-2025",
+          "emissionFactor": "0.16",
           "unitDenominator": "度(kWh)",
           "unitNumerator": "公斤(kg)",
-          "announcementYear": "2025",
+          "announcementYear": "2026",
           "source": "European Environment Agency, European Union",
           "regionCode": "BE",
           "lifecycleScope": "大門到大門",
-          "inventoryStart": "2024/1/1",
-          "inventoryEnd": "2024/12/31",
+          "inventoryStart": "2025/1/1",
+          "inventoryEnd": "2025/12/31",
           "techDescZh": "取自European Environment Agency, European Union公告之國家電力係數",
           "techDescEn": "Taken from European Environment Agency (EEA) Greenhouse gas emissions intensity of electricity generation",
           "exclusions": "",
           "notes": ""
         }
       ],
-      "resourceYearUpdate": null,
+      "resourceYearUpdate": "2025",
       "discovery": {
         "url": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
         "title": "Greenhouse gas emission intensity of electricity generation, country level",
-        "publishedAt": "2025-11-06T08:36:41+00:00",
+        "publishedAt": "2026-10-14T14:50:00+00:00",
         "method": "plone_search",
-        "contentHash": "0a2668e4d109ca83",
+        "contentHash": "e7f4af6fe3ba1a92",
         "detectedYears": [
-          2025
+          2026
         ]
-      }
+      },
+      "savedAttachments": [
+        {
+          "resourceId": "34",
+          "country": "比利時",
+          "filename": "eea_2026.csv",
+          "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-12-12/34_比利時/eea_2026.csv",
+          "sourceUrl": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
+          "format": "csv"
+        }
+      ]
     },
     {
       "resource": {
@@ -989,13 +1169,13 @@
         "currentDataYear": "2024"
       },
       "status": "auto",
-      "hasUpdate": false,
+      "hasUpdate": true,
       "parsed": {
-        "contentHash": "0a2668e4d109ca83",
-        "html": "[4261 bytes omitted]",
-        "detectedDataYear": "2024",
-        "detectedFactor": 0.175,
-        "announcementYear": 2025,
+        "contentHash": "e7f4af6fe3ba1a92",
+        "html": "[4382 bytes omitted]",
+        "detectedDataYear": "2025",
+        "detectedFactor": 0.127,
+        "announcementYear": 2026,
         "sourceOrg": "European Environment Agency, European Union",
         "confidence": "high"
       },
@@ -1003,34 +1183,44 @@
         {
           "id": "",
           "greenhouseGas": "CO2",
-          "displayNameZh": "斯洛維尼亞國家電力係數-2024年",
-          "displayNameEn": "Slovenia Electricity-2024",
-          "emissionFactor": "0.175",
+          "displayNameZh": "斯洛維尼亞國家電力係數-2025年",
+          "displayNameEn": "Slovenia Electricity-2025",
+          "emissionFactor": "0.127",
           "unitDenominator": "度(kWh)",
           "unitNumerator": "公斤(kg)",
-          "announcementYear": "2025",
+          "announcementYear": "2026",
           "source": "European Environment Agency, European Union",
           "regionCode": "SI",
           "lifecycleScope": "大門到大門",
-          "inventoryStart": "2024/1/1",
-          "inventoryEnd": "2024/12/31",
+          "inventoryStart": "2025/1/1",
+          "inventoryEnd": "2025/12/31",
           "techDescZh": "取自European Environment Agency, European Union公告之國家電力係數",
           "techDescEn": "Taken from European Environment Agency (EEA) Greenhouse gas emissions intensity of electricity generation",
           "exclusions": "",
           "notes": ""
         }
       ],
-      "resourceYearUpdate": null,
+      "resourceYearUpdate": "2025",
       "discovery": {
         "url": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
         "title": "Greenhouse gas emission intensity of electricity generation, country level",
-        "publishedAt": "2025-11-06T08:36:41+00:00",
+        "publishedAt": "2026-10-14T14:50:00+00:00",
         "method": "plone_search",
-        "contentHash": "0a2668e4d109ca83",
+        "contentHash": "e7f4af6fe3ba1a92",
         "detectedYears": [
-          2025
+          2026
         ]
-      }
+      },
+      "savedAttachments": [
+        {
+          "resourceId": "35",
+          "country": "斯洛維尼亞",
+          "filename": "eea_2026.csv",
+          "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-12-12/35_斯洛維尼亞/eea_2026.csv",
+          "sourceUrl": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
+          "format": "csv"
+        }
+      ]
     },
     {
       "resource": {
@@ -1043,13 +1233,13 @@
         "currentDataYear": "2024"
       },
       "status": "auto",
-      "hasUpdate": false,
+      "hasUpdate": true,
       "parsed": {
-        "contentHash": "0a2668e4d109ca83",
-        "html": "[4261 bytes omitted]",
-        "detectedDataYear": "2024",
-        "detectedFactor": 0.237,
-        "announcementYear": 2025,
+        "contentHash": "e7f4af6fe3ba1a92",
+        "html": "[4382 bytes omitted]",
+        "detectedDataYear": "2025",
+        "detectedFactor": 0.216,
+        "announcementYear": 2026,
         "sourceOrg": "European Environment Agency, European Union",
         "confidence": "high"
       },
@@ -1057,34 +1247,44 @@
         {
           "id": "",
           "greenhouseGas": "CO2",
-          "displayNameZh": "愛爾蘭國家電力係數-2024年",
-          "displayNameEn": "Ireland Electricity-2024",
-          "emissionFactor": "0.237",
+          "displayNameZh": "愛爾蘭國家電力係數-2025年",
+          "displayNameEn": "Ireland Electricity-2025",
+          "emissionFactor": "0.216",
           "unitDenominator": "度(kWh)",
           "unitNumerator": "公斤(kg)",
-          "announcementYear": "2025",
+          "announcementYear": "2026",
           "source": "European Environment Agency, European Union",
           "regionCode": "IE",
           "lifecycleScope": "大門到大門",
-          "inventoryStart": "2024/1/1",
-          "inventoryEnd": "2024/12/31",
+          "inventoryStart": "2025/1/1",
+          "inventoryEnd": "2025/12/31",
           "techDescZh": "取自European Environment Agency, European Union公告之國家電力係數",
           "techDescEn": "Taken from European Environment Agency (EEA) Greenhouse gas emissions intensity of electricity generation",
           "exclusions": "",
           "notes": ""
         }
       ],
-      "resourceYearUpdate": null,
+      "resourceYearUpdate": "2025",
       "discovery": {
         "url": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
         "title": "Greenhouse gas emission intensity of electricity generation, country level",
-        "publishedAt": "2025-11-06T08:36:41+00:00",
+        "publishedAt": "2026-10-14T14:50:00+00:00",
         "method": "plone_search",
-        "contentHash": "0a2668e4d109ca83",
+        "contentHash": "e7f4af6fe3ba1a92",
         "detectedYears": [
-          2025
+          2026
         ]
-      }
+      },
+      "savedAttachments": [
+        {
+          "resourceId": "36",
+          "country": "愛爾蘭",
+          "filename": "eea_2026.csv",
+          "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-12-12/36_愛爾蘭/eea_2026.csv",
+          "sourceUrl": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
+          "format": "csv"
+        }
+      ]
     },
     {
       "resource": {
@@ -1097,13 +1297,13 @@
         "currentDataYear": "2024"
       },
       "status": "auto",
-      "hasUpdate": false,
+      "hasUpdate": true,
       "parsed": {
-        "contentHash": "0a2668e4d109ca83",
-        "html": "[4261 bytes omitted]",
-        "detectedDataYear": "2024",
-        "detectedFactor": 0.304,
-        "announcementYear": 2025,
+        "contentHash": "e7f4af6fe3ba1a92",
+        "html": "[4382 bytes omitted]",
+        "detectedDataYear": "2025",
+        "detectedFactor": 0.273,
+        "announcementYear": 2026,
         "sourceOrg": "European Environment Agency, European Union",
         "confidence": "high"
       },
@@ -1111,34 +1311,44 @@
         {
           "id": "",
           "greenhouseGas": "CO2",
-          "displayNameZh": "希臘國家電力係數-2024年",
-          "displayNameEn": "Greece Electricity-2024",
-          "emissionFactor": "0.304",
+          "displayNameZh": "希臘國家電力係數-2025年",
+          "displayNameEn": "Greece Electricity-2025",
+          "emissionFactor": "0.273",
           "unitDenominator": "度(kWh)",
           "unitNumerator": "公斤(kg)",
-          "announcementYear": "2025",
+          "announcementYear": "2026",
           "source": "European Environment Agency, European Union",
           "regionCode": "GR",
           "lifecycleScope": "大門到大門",
-          "inventoryStart": "2024/1/1",
-          "inventoryEnd": "2024/12/31",
+          "inventoryStart": "2025/1/1",
+          "inventoryEnd": "2025/12/31",
           "techDescZh": "取自European Environment Agency, European Union公告之國家電力係數",
           "techDescEn": "Taken from European Environment Agency (EEA) Greenhouse gas emissions intensity of electricity generation",
           "exclusions": "",
           "notes": ""
         }
       ],
-      "resourceYearUpdate": null,
+      "resourceYearUpdate": "2025",
       "discovery": {
         "url": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
         "title": "Greenhouse gas emission intensity of electricity generation, country level",
-        "publishedAt": "2025-11-06T08:36:41+00:00",
+        "publishedAt": "2026-10-14T14:50:00+00:00",
         "method": "plone_search",
-        "contentHash": "0a2668e4d109ca83",
+        "contentHash": "e7f4af6fe3ba1a92",
         "detectedYears": [
-          2025
+          2026
         ]
-      }
+      },
+      "savedAttachments": [
+        {
+          "resourceId": "37",
+          "country": "希臘",
+          "filename": "eea_2026.csv",
+          "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-12-12/37_希臘/eea_2026.csv",
+          "sourceUrl": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
+          "format": "csv"
+        }
+      ]
     },
     {
       "resource": {
@@ -1151,13 +1361,13 @@
         "currentDataYear": "2024"
       },
       "status": "auto",
-      "hasUpdate": false,
+      "hasUpdate": true,
       "parsed": {
-        "contentHash": "0a2668e4d109ca83",
-        "html": "[4261 bytes omitted]",
-        "detectedDataYear": "2024",
-        "detectedFactor": 0.188,
-        "announcementYear": 2025,
+        "contentHash": "e7f4af6fe3ba1a92",
+        "html": "[4382 bytes omitted]",
+        "detectedDataYear": "2025",
+        "detectedFactor": 0.182,
+        "announcementYear": 2026,
         "sourceOrg": "European Environment Agency, European Union",
         "confidence": "high"
       },
@@ -1165,34 +1375,44 @@
         {
           "id": "",
           "greenhouseGas": "CO2",
-          "displayNameZh": "羅馬尼亞國家電力係數-2024年",
-          "displayNameEn": "Romania Electricity-2024",
-          "emissionFactor": "0.188",
+          "displayNameZh": "羅馬尼亞國家電力係數-2025年",
+          "displayNameEn": "Romania Electricity-2025",
+          "emissionFactor": "0.182",
           "unitDenominator": "度(kWh)",
           "unitNumerator": "公斤(kg)",
-          "announcementYear": "2025",
+          "announcementYear": "2026",
           "source": "European Environment Agency, European Union",
           "regionCode": "RO",
           "lifecycleScope": "大門到大門",
-          "inventoryStart": "2024/1/1",
-          "inventoryEnd": "2024/12/31",
+          "inventoryStart": "2025/1/1",
+          "inventoryEnd": "2025/12/31",
           "techDescZh": "取自European Environment Agency, European Union公告之國家電力係數",
           "techDescEn": "Taken from European Environment Agency (EEA) Greenhouse gas emissions intensity of electricity generation",
           "exclusions": "",
           "notes": ""
         }
       ],
-      "resourceYearUpdate": null,
+      "resourceYearUpdate": "2025",
       "discovery": {
         "url": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
         "title": "Greenhouse gas emission intensity of electricity generation, country level",
-        "publishedAt": "2025-11-06T08:36:41+00:00",
+        "publishedAt": "2026-10-14T14:50:00+00:00",
         "method": "plone_search",
-        "contentHash": "0a2668e4d109ca83",
+        "contentHash": "e7f4af6fe3ba1a92",
         "detectedYears": [
-          2025
+          2026
         ]
-      }
+      },
+      "savedAttachments": [
+        {
+          "resourceId": "38",
+          "country": "羅馬尼亞",
+          "filename": "eea_2026.csv",
+          "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-12-12/38_羅馬尼亞/eea_2026.csv",
+          "sourceUrl": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
+          "format": "csv"
+        }
+      ]
     },
     {
       "resource": {
@@ -1205,13 +1425,13 @@
         "currentDataYear": "2024"
       },
       "status": "auto",
-      "hasUpdate": false,
+      "hasUpdate": true,
       "parsed": {
-        "contentHash": "0a2668e4d109ca83",
-        "html": "[4261 bytes omitted]",
-        "detectedDataYear": "2024",
-        "detectedFactor": 0.248,
-        "announcementYear": 2025,
+        "contentHash": "e7f4af6fe3ba1a92",
+        "html": "[4382 bytes omitted]",
+        "detectedDataYear": "2025",
+        "detectedFactor": 0.195,
+        "announcementYear": 2026,
         "sourceOrg": "European Environment Agency, European Union",
         "confidence": "high"
       },
@@ -1219,34 +1439,44 @@
         {
           "id": "",
           "greenhouseGas": "CO2",
-          "displayNameZh": "保加利亞國家電力係數-2024年",
-          "displayNameEn": "Bulgaria Electricity-2024",
-          "emissionFactor": "0.248",
+          "displayNameZh": "保加利亞國家電力係數-2025年",
+          "displayNameEn": "Bulgaria Electricity-2025",
+          "emissionFactor": "0.195",
           "unitDenominator": "度(kWh)",
           "unitNumerator": "公斤(kg)",
-          "announcementYear": "2025",
+          "announcementYear": "2026",
           "source": "European Environment Agency, European Union",
           "regionCode": "BG",
           "lifecycleScope": "大門到大門",
-          "inventoryStart": "2024/1/1",
-          "inventoryEnd": "2024/12/31",
+          "inventoryStart": "2025/1/1",
+          "inventoryEnd": "2025/12/31",
           "techDescZh": "取自European Environment Agency, European Union公告之國家電力係數",
           "techDescEn": "Taken from European Environment Agency (EEA) Greenhouse gas emissions intensity of electricity generation",
           "exclusions": "",
           "notes": ""
         }
       ],
-      "resourceYearUpdate": null,
+      "resourceYearUpdate": "2025",
       "discovery": {
         "url": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
         "title": "Greenhouse gas emission intensity of electricity generation, country level",
-        "publishedAt": "2025-11-06T08:36:41+00:00",
+        "publishedAt": "2026-10-14T14:50:00+00:00",
         "method": "plone_search",
-        "contentHash": "0a2668e4d109ca83",
+        "contentHash": "e7f4af6fe3ba1a92",
         "detectedYears": [
-          2025
+          2026
         ]
-      }
+      },
+      "savedAttachments": [
+        {
+          "resourceId": "39",
+          "country": "保加利亞",
+          "filename": "eea_2026.csv",
+          "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-12-12/39_保加利亞/eea_2026.csv",
+          "sourceUrl": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
+          "format": "csv"
+        }
+      ]
     },
     {
       "resource": {
@@ -1258,49 +1488,61 @@
         "sourceUrl": "Greenhouse gas emission intensity of electricity generation, country level | Greenhouse gas emission intensity of electricity generation in Europe | European Environment Agency (EEA)",
         "currentDataYear": "2024"
       },
-      "status": "auto",
-      "hasUpdate": false,
+      "status": "update_detected",
+      "hasUpdate": true,
       "parsed": {
-        "contentHash": "0a2668e4d109ca83",
-        "html": "[4261 bytes omitted]",
-        "detectedDataYear": "2024",
-        "detectedFactor": 0.338,
-        "announcementYear": 2025,
+        "contentHash": "e7f4af6fe3ba1a92",
+        "html": "[4382 bytes omitted]",
+        "detectedDataYear": null,
+        "detectedFactor": null,
+        "announcementYear": 2026,
         "sourceOrg": "European Environment Agency, European Union",
-        "confidence": "high"
+        "confidence": "low",
+        "message": "EEA CSV 中找不到 Czechia"
       },
       "outputRows": [
         {
           "id": "",
           "greenhouseGas": "CO2",
-          "displayNameZh": "捷克國家電力係數-2024年",
-          "displayNameEn": "Czechia Electricity-2024",
-          "emissionFactor": "0.338",
+          "displayNameZh": "捷克國家電力係數-2026年",
+          "displayNameEn": "Czechia Electricity-2026",
+          "emissionFactor": "",
           "unitDenominator": "度(kWh)",
           "unitNumerator": "公斤(kg)",
-          "announcementYear": "2025",
-          "source": "European Environment Agency, European Union",
+          "announcementYear": "2027",
+          "source": "捷克",
           "regionCode": "CZ",
           "lifecycleScope": "大門到大門",
-          "inventoryStart": "2024/1/1",
-          "inventoryEnd": "2024/12/31",
-          "techDescZh": "取自European Environment Agency, European Union公告之國家電力係數",
-          "techDescEn": "Taken from European Environment Agency (EEA) Greenhouse gas emissions intensity of electricity generation",
+          "inventoryStart": "2026/1/1",
+          "inventoryEnd": "2026/12/31",
+          "techDescZh": "取自捷克公告之捷克國家電力係數",
+          "techDescEn": "Derived from the national electricity emission factor published by 捷克 in Czechia.",
           "exclusions": "",
-          "notes": ""
+          "notes": "【需人工確認】發現可能更新：Greenhouse gas emission intensity of electricity generation, country level（發現方式：EEA 資料庫搜尋，未能自動解析係數）"
         }
       ],
       "resourceYearUpdate": null,
+      "message": "EEA CSV 中找不到 Czechia",
       "discovery": {
         "url": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
         "title": "Greenhouse gas emission intensity of electricity generation, country level",
-        "publishedAt": "2025-11-06T08:36:41+00:00",
+        "publishedAt": "2026-10-14T14:50:00+00:00",
         "method": "plone_search",
-        "contentHash": "0a2668e4d109ca83",
+        "contentHash": "e7f4af6fe3ba1a92",
         "detectedYears": [
-          2025
+          2026
         ]
-      }
+      },
+      "savedAttachments": [
+        {
+          "resourceId": "40",
+          "country": "捷克",
+          "filename": "eea_2026.csv",
+          "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-12-12/40_捷克/eea_2026.csv",
+          "sourceUrl": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
+          "format": "csv"
+        }
+      ]
     },
     {
       "resource": {
@@ -1313,13 +1555,13 @@
         "currentDataYear": "2024"
       },
       "status": "auto",
-      "hasUpdate": false,
+      "hasUpdate": true,
       "parsed": {
-        "contentHash": "0a2668e4d109ca83",
-        "html": "[4261 bytes omitted]",
-        "detectedDataYear": "2024",
-        "detectedFactor": 0.337,
-        "announcementYear": 2025,
+        "contentHash": "e7f4af6fe3ba1a92",
+        "html": "[4382 bytes omitted]",
+        "detectedDataYear": "2025",
+        "detectedFactor": 0.324,
+        "announcementYear": 2026,
         "sourceOrg": "European Environment Agency, European Union",
         "confidence": "high"
       },
@@ -1327,34 +1569,44 @@
         {
           "id": "",
           "greenhouseGas": "CO2",
-          "displayNameZh": "馬爾他國家電力係數-2024年",
-          "displayNameEn": "Malta Electricity-2024",
-          "emissionFactor": "0.337",
+          "displayNameZh": "馬爾他國家電力係數-2025年",
+          "displayNameEn": "Malta Electricity-2025",
+          "emissionFactor": "0.324",
           "unitDenominator": "度(kWh)",
           "unitNumerator": "公斤(kg)",
-          "announcementYear": "2025",
+          "announcementYear": "2026",
           "source": "European Environment Agency, European Union",
           "regionCode": "MT",
           "lifecycleScope": "大門到大門",
-          "inventoryStart": "2024/1/1",
-          "inventoryEnd": "2024/12/31",
+          "inventoryStart": "2025/1/1",
+          "inventoryEnd": "2025/12/31",
           "techDescZh": "取自European Environment Agency, European Union公告之國家電力係數",
           "techDescEn": "Taken from European Environment Agency (EEA) Greenhouse gas emissions intensity of electricity generation",
           "exclusions": "",
           "notes": ""
         }
       ],
-      "resourceYearUpdate": null,
+      "resourceYearUpdate": "2025",
       "discovery": {
         "url": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
         "title": "Greenhouse gas emission intensity of electricity generation, country level",
-        "publishedAt": "2025-11-06T08:36:41+00:00",
+        "publishedAt": "2026-10-14T14:50:00+00:00",
         "method": "plone_search",
-        "contentHash": "0a2668e4d109ca83",
+        "contentHash": "e7f4af6fe3ba1a92",
         "detectedYears": [
-          2025
+          2026
         ]
-      }
+      },
+      "savedAttachments": [
+        {
+          "resourceId": "41",
+          "country": "馬爾他",
+          "filename": "eea_2026.csv",
+          "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-12-12/41_馬爾他/eea_2026.csv",
+          "sourceUrl": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
+          "format": "csv"
+        }
+      ]
     },
     {
       "resource": {
@@ -1367,13 +1619,13 @@
         "currentDataYear": "2024"
       },
       "status": "auto",
-      "hasUpdate": false,
+      "hasUpdate": true,
       "parsed": {
-        "contentHash": "0a2668e4d109ca83",
-        "html": "[4261 bytes omitted]",
-        "detectedDataYear": "2024",
-        "detectedFactor": 0.561,
-        "announcementYear": 2025,
+        "contentHash": "e7f4af6fe3ba1a92",
+        "html": "[4382 bytes omitted]",
+        "detectedDataYear": "2025",
+        "detectedFactor": 0.547,
+        "announcementYear": 2026,
         "sourceOrg": "European Environment Agency, European Union",
         "confidence": "high"
       },
@@ -1381,34 +1633,44 @@
         {
           "id": "",
           "greenhouseGas": "CO2",
-          "displayNameZh": "賽普勒斯國家電力係數-2024年",
-          "displayNameEn": "Cyprus Electricity-2024",
-          "emissionFactor": "0.561",
+          "displayNameZh": "賽普勒斯國家電力係數-2025年",
+          "displayNameEn": "Cyprus Electricity-2025",
+          "emissionFactor": "0.547",
           "unitDenominator": "度(kWh)",
           "unitNumerator": "公斤(kg)",
-          "announcementYear": "2025",
+          "announcementYear": "2026",
           "source": "European Environment Agency, European Union",
           "regionCode": "CY",
           "lifecycleScope": "大門到大門",
-          "inventoryStart": "2024/1/1",
-          "inventoryEnd": "2024/12/31",
+          "inventoryStart": "2025/1/1",
+          "inventoryEnd": "2025/12/31",
           "techDescZh": "取自European Environment Agency, European Union公告之國家電力係數",
           "techDescEn": "Taken from European Environment Agency (EEA) Greenhouse gas emissions intensity of electricity generation",
           "exclusions": "",
           "notes": ""
         }
       ],
-      "resourceYearUpdate": null,
+      "resourceYearUpdate": "2025",
       "discovery": {
         "url": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
         "title": "Greenhouse gas emission intensity of electricity generation, country level",
-        "publishedAt": "2025-11-06T08:36:41+00:00",
+        "publishedAt": "2026-10-14T14:50:00+00:00",
         "method": "plone_search",
-        "contentHash": "0a2668e4d109ca83",
+        "contentHash": "e7f4af6fe3ba1a92",
         "detectedYears": [
-          2025
+          2026
         ]
-      }
+      },
+      "savedAttachments": [
+        {
+          "resourceId": "42",
+          "country": "賽普勒斯",
+          "filename": "eea_2026.csv",
+          "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-12-12/42_賽普勒斯/eea_2026.csv",
+          "sourceUrl": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
+          "format": "csv"
+        }
+      ]
     },
     {
       "resource": {
@@ -1421,13 +1683,13 @@
         "currentDataYear": "2024"
       },
       "status": "auto",
-      "hasUpdate": false,
+      "hasUpdate": true,
       "parsed": {
-        "contentHash": "0a2668e4d109ca83",
-        "html": "[4261 bytes omitted]",
-        "detectedDataYear": "2024",
-        "detectedFactor": 0.384,
-        "announcementYear": 2025,
+        "contentHash": "e7f4af6fe3ba1a92",
+        "html": "[4382 bytes omitted]",
+        "detectedDataYear": "2025",
+        "detectedFactor": 0.361,
+        "announcementYear": 2026,
         "sourceOrg": "European Environment Agency, European Union",
         "confidence": "high"
       },
@@ -1435,34 +1697,44 @@
         {
           "id": "",
           "greenhouseGas": "CO2",
-          "displayNameZh": "愛沙尼亞國家電力係數-2024年",
-          "displayNameEn": "Estonia Electricity-2024",
-          "emissionFactor": "0.384",
+          "displayNameZh": "愛沙尼亞國家電力係數-2025年",
+          "displayNameEn": "Estonia Electricity-2025",
+          "emissionFactor": "0.361",
           "unitDenominator": "度(kWh)",
           "unitNumerator": "公斤(kg)",
-          "announcementYear": "2025",
+          "announcementYear": "2026",
           "source": "European Environment Agency, European Union",
           "regionCode": "EE",
           "lifecycleScope": "大門到大門",
-          "inventoryStart": "2024/1/1",
-          "inventoryEnd": "2024/12/31",
+          "inventoryStart": "2025/1/1",
+          "inventoryEnd": "2025/12/31",
           "techDescZh": "取自European Environment Agency, European Union公告之國家電力係數",
           "techDescEn": "Taken from European Environment Agency (EEA) Greenhouse gas emissions intensity of electricity generation",
           "exclusions": "",
           "notes": ""
         }
       ],
-      "resourceYearUpdate": null,
+      "resourceYearUpdate": "2025",
       "discovery": {
         "url": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
         "title": "Greenhouse gas emission intensity of electricity generation, country level",
-        "publishedAt": "2025-11-06T08:36:41+00:00",
+        "publishedAt": "2026-10-14T14:50:00+00:00",
         "method": "plone_search",
-        "contentHash": "0a2668e4d109ca83",
+        "contentHash": "e7f4af6fe3ba1a92",
         "detectedYears": [
-          2025
+          2026
         ]
-      }
+      },
+      "savedAttachments": [
+        {
+          "resourceId": "43",
+          "country": "愛沙尼亞",
+          "filename": "eea_2026.csv",
+          "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-12-12/43_愛沙尼亞/eea_2026.csv",
+          "sourceUrl": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
+          "format": "csv"
+        }
+      ]
     },
     {
       "resource": {
@@ -1477,7 +1749,7 @@
       "status": "auto",
       "hasUpdate": false,
       "parsed": {
-        "contentHash": "92693f5c59a78056",
+        "contentHash": "ff26557c95f5e871",
         "html": "[70897 bytes omitted]",
         "detectedDataYear": "2025",
         "detectedFactor": 0.467,
@@ -1551,7 +1823,7 @@
         "url": "https://www.moeaea.gov.tw/ecw/populace/content/SubMenu.aspx?menu_id=114",
         "title": "Last successful discovery URL",
         "method": "snapshot_sticky",
-        "contentHash": "92693f5c59a78056"
+        "contentHash": "ff26557c95f5e871"
       }
     },
     {
@@ -1638,7 +1910,7 @@
       "status": "auto",
       "hasUpdate": false,
       "parsed": {
-        "contentHash": "4e1c234d8c5f551d",
+        "contentHash": "808db12ba00f74f2",
         "html": "[436971 bytes omitted]",
         "detectedDataYear": "2020-2022",
         "detectedFactor": 0.4541,
@@ -1672,7 +1944,7 @@
         "url": "https://www.gir.go.kr/home/board/read.do?pagerOffset=0&maxPageItems=10&maxIndexPages=10&searchKey=&searchValue=&menuId=36&boardId=82&boardMasterId=2&boardCategoryId=&pagerOffset=",
         "title": "Last successful discovery URL",
         "method": "snapshot_sticky",
-        "contentHash": "4e1c234d8c5f551d"
+        "contentHash": "808db12ba00f74f2"
       }
     },
     {
@@ -1736,13 +2008,13 @@
         "currentDataYear": "2024"
       },
       "status": "auto",
-      "hasUpdate": false,
+      "hasUpdate": true,
       "parsed": {
-        "contentHash": "7dcefd230221709e",
-        "html": "[1596719 bytes omitted]",
-        "detectedDataYear": "2024",
-        "detectedFactor": 0.402,
-        "announcementYear": 2025,
+        "contentHash": "d3c5d46a357e6c79",
+        "html": "[1655849 bytes omitted]",
+        "detectedDataYear": "2025",
+        "detectedFactor": 0.404417,
+        "announcementYear": 2026,
         "sourceOrg": "Energy Market Authority (Singapore)",
         "confidence": "high"
       },
@@ -1750,30 +2022,40 @@
         {
           "id": "",
           "greenhouseGas": "CO2",
-          "displayNameZh": "新加坡國家電力係數-2024年",
-          "displayNameEn": "Singapore Electricity-2024",
-          "emissionFactor": "0.402",
+          "displayNameZh": "新加坡國家電力係數-2025年",
+          "displayNameEn": "Singapore Electricity-2025",
+          "emissionFactor": "0.404417",
           "unitDenominator": "度(kWh)",
           "unitNumerator": "公斤(kg)",
-          "announcementYear": "2025",
+          "announcementYear": "2026",
           "source": "Energy Market Authority (Singapore)",
           "regionCode": "SG",
           "lifecycleScope": "大門到大門",
-          "inventoryStart": "2024/1/1",
-          "inventoryEnd": "2024/12/31",
+          "inventoryStart": "2025/1/1",
+          "inventoryEnd": "2025/12/31",
           "techDescZh": "取自Energy Market Authority (Singapore)公告之新加坡國家電力係數",
           "techDescEn": "Derived from the national electricity emission factor published by Energy Market Authority (Singapore) in Singapore.",
           "exclusions": "",
           "notes": ""
         }
       ],
-      "resourceYearUpdate": null,
+      "resourceYearUpdate": "2025",
       "discovery": {
         "url": "https://www.ema.gov.sg/content/dam/corporate/resources/singapore-energy-statistics/excel/SES_tabular.xlsx.coredownload.xlsx",
         "title": "Last successful discovery URL",
         "method": "snapshot_sticky",
-        "contentHash": "7dcefd230221709e"
-      }
+        "contentHash": "d3c5d46a357e6c79"
+      },
+      "savedAttachments": [
+        {
+          "resourceId": "5",
+          "country": "新加坡",
+          "filename": "SES_tabular.xlsx.coredownload.xlsx",
+          "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-12-12/5_新加坡/SES_tabular.xlsx.coredownload.xlsx",
+          "sourceUrl": "https://www.ema.gov.sg/content/dam/corporate/resources/singapore-energy-statistics/excel/SES_tabular.xlsx.coredownload.xlsx",
+          "format": "xlsx"
+        }
+      ]
     },
     {
       "resource": {
@@ -1876,8 +2158,8 @@
       "status": "auto",
       "hasUpdate": false,
       "parsed": {
-        "contentHash": "76fc027888afe0d8",
-        "html": "[102425 bytes omitted]",
+        "contentHash": "03a1830f5255a048",
+        "html": "[102115 bytes omitted]",
         "detectedDataYear": "2022-2024",
         "detectedFactor": 0.475,
         "announcementYear": 2026,
@@ -1910,7 +2192,7 @@
         "url": "https://thaicarbonlabel.tgo.or.th/index.php?lang=EN&mod=YjNKbllXNXBlbUYwYVc5dVgyVnRhWE56YVc5dQ",
         "title": "Last successful discovery URL",
         "method": "snapshot_sticky",
-        "contentHash": "76fc027888afe0d8"
+        "contentHash": "03a1830f5255a048"
       }
     },
     {
@@ -1926,8 +2208,8 @@
       "status": "auto",
       "hasUpdate": false,
       "parsed": {
-        "contentHash": "dcfe32285fbfac11",
-        "html": "[309026 bytes omitted]",
+        "contentHash": "aa023a580e2cbce9",
+        "html": "[310644 bytes omitted]",
         "detectedDataYear": "2023",
         "detectedFactor": 0.6592,
         "announcementYear": 2024,
@@ -1960,7 +2242,7 @@
         "url": "https://www.climatechange.vn/climate_news/viet-nams-2023-updated-grid-emission-factor-signifies-lower-electricity-emissions/",
         "title": "Last successful discovery URL",
         "method": "snapshot_sticky",
-        "contentHash": "dcfe32285fbfac11"
+        "contentHash": "aa023a580e2cbce9"
       }
     },
     {
@@ -1976,8 +2258,8 @@
       "status": "needs_review",
       "hasUpdate": true,
       "parsed": {
-        "contentHash": "38fa9ead2f894951",
-        "html": "[45073 bytes omitted]",
+        "contentHash": "fb3acd3b0e33824e",
+        "html": "[42255 bytes omitted]",
         "detectedDataYear": "2019-2021",
         "detectedFactor": null,
         "announcementYear": 2022,
@@ -2012,14 +2294,14 @@
         "url": "https://doe.gov.ph/announcements/national-grid-emission-factor-2019-202",
         "title": "Last successful discovery URL",
         "method": "snapshot_sticky",
-        "contentHash": "38fa9ead2f894951"
+        "contentHash": "fb3acd3b0e33824e"
       },
       "savedAttachments": [
         {
           "resourceId": "9",
           "country": "菲律賓",
           "filename": "source_url.txt",
-          "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-10-16/9_菲律賓/source_url.txt",
+          "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-12-12/9_菲律賓/source_url.txt",
           "sourceUrl": "https://doe.gov.ph/announcements/national-grid-emission-factor-2019-202",
           "format": "text"
         }
@@ -2035,51 +2317,27 @@
         "sourceUrl": "https://cea.nic.in/cdm-co2-baseline-database/?lang=en",
         "currentDataYear": "2024-2025"
       },
-      "status": "needs_review",
-      "hasUpdate": true,
-      "parsed": {
-        "contentHash": "c203078a3b72e5a1",
-        "html": "[9995 bytes omitted]",
-        "detectedDataYear": "2024-2025",
-        "detectedFactor": null,
-        "announcementYear": 2025,
-        "sourceOrg": "Central Electricity Authority of India",
-        "confidence": "low"
-      },
-      "outputRows": [
-        {
-          "id": "",
-          "greenhouseGas": "CO2",
-          "displayNameZh": "印度國家電力係數-2024-2025",
-          "displayNameEn": "India Electricity-2024-2025",
-          "emissionFactor": "",
-          "unitDenominator": "度(kWh)",
-          "unitNumerator": "公斤(kg)",
-          "announcementYear": "2025",
-          "source": "Central Electricity Authority of India",
-          "regionCode": "IN",
-          "lifecycleScope": "大門到大門",
-          "inventoryStart": "2024/7/1",
-          "inventoryEnd": "2025/6/30",
-          "techDescZh": "1.取自印度中央電力局公告之國家電力係數\n2.適用於印度財政年度 2024-2025",
-          "techDescEn": "1. Taken from the national electricity emission factor published by Central Electricity Authority of India\n2. Applicable to Indian financial year 2024-2025",
-          "exclusions": "",
-          "notes": ""
-        }
-      ],
+      "status": "update_detected",
+      "hasUpdate": false,
+      "parsed": null,
+      "outputRows": [],
       "resourceYearUpdate": null,
+      "message": "發現可能更新：Configured direct data file（未能自動解析係數）",
       "discovery": {
         "url": "https://cea.nic.in/wp-content/uploads/baseline/2025/12/CO2_Database_V_21.0.xlsx",
-        "title": "Last successful discovery URL",
-        "method": "snapshot_sticky",
-        "contentHash": "c203078a3b72e5a1"
+        "title": "Configured direct data file",
+        "publishedAt": "2025",
+        "method": "source_fallback_file",
+        "detectedYears": [
+          2025
+        ]
       },
       "savedAttachments": [
         {
           "resourceId": "10",
           "country": "印度",
-          "filename": "CO2_Database_V_21.0.txt",
-          "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-10-16/10_印度/CO2_Database_V_21.0.txt",
+          "filename": "source_url.txt",
+          "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-12-12/10_印度/source_url.txt",
           "sourceUrl": "https://cea.nic.in/wp-content/uploads/baseline/2025/12/CO2_Database_V_21.0.xlsx",
           "format": "text"
         }
@@ -3877,8 +4135,8 @@
       "status": "auto",
       "hasUpdate": true,
       "parsed": {
-        "contentHash": "bf50a079ccd0bf8a",
-        "html": "[126711 bytes omitted]",
+        "contentHash": "eec07a33083a5305",
+        "html": "[126708 bytes omitted]",
         "detectedDataYear": "2026",
         "detectedFactor": null,
         "announcementYear": 2026,
@@ -4139,37 +4397,424 @@
         "url": "https://www.canada.ca/en/environment-climate-change/services/climate-change/pricing-pollution-how-it-will-work/output-based-pricing-system/federal-greenhouse-gas-offset-system/emission-factors-reference-values.html",
         "title": "Last successful discovery URL",
         "method": "snapshot_sticky",
-        "contentHash": "bf50a079ccd0bf8a"
+        "contentHash": "eec07a33083a5305"
       },
       "savedAttachments": [
         {
           "resourceId": "22",
           "country": "加拿大",
           "filename": "Download the alternative format.pdf",
-          "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-10-16/22_加拿大/Download the alternative format.pdf",
+          "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-12-12/22_加拿大/Download the alternative format.pdf",
           "sourceUrl": "https://publications.gc.ca/collections/collection_2026/eccc/En84-294-2026-eng.pdf",
           "format": "pdf"
         }
       ]
     }
   ],
-  "resourceYearChanges": [],
-  "outputFile": "/home/runner/work/emissionfactor/emissionfactor/data/output/EF_output_2026-10-16.csv",
+  "resourceYearChanges": [
+    {
+      "id": "5",
+      "country": "新加坡",
+      "from": "2024",
+      "to": "2025"
+    },
+    {
+      "id": "12",
+      "country": "芬蘭",
+      "from": "2024",
+      "to": "2025"
+    },
+    {
+      "id": "13",
+      "country": "瑞典",
+      "from": "2024",
+      "to": "2025"
+    },
+    {
+      "id": "14",
+      "country": "德國",
+      "from": "2024",
+      "to": "2025"
+    },
+    {
+      "id": "16",
+      "country": "荷蘭",
+      "from": "2024",
+      "to": "2025"
+    },
+    {
+      "id": "17",
+      "country": "法國",
+      "from": "2024",
+      "to": "2025"
+    },
+    {
+      "id": "19",
+      "country": "義大利",
+      "from": "2024",
+      "to": "2025"
+    },
+    {
+      "id": "23",
+      "country": "波蘭",
+      "from": "2024",
+      "to": "2025"
+    },
+    {
+      "id": "24",
+      "country": "立陶宛",
+      "from": "2024",
+      "to": "2025"
+    },
+    {
+      "id": "25",
+      "country": "盧森堡",
+      "from": "2024",
+      "to": "2025"
+    },
+    {
+      "id": "26",
+      "country": "奧地利",
+      "from": "2024",
+      "to": "2025"
+    },
+    {
+      "id": "27",
+      "country": "葡萄牙",
+      "from": "2024",
+      "to": "2025"
+    },
+    {
+      "id": "28",
+      "country": "斯洛伐克",
+      "from": "2024",
+      "to": "2025"
+    },
+    {
+      "id": "29",
+      "country": "丹麥",
+      "from": "2024",
+      "to": "2025"
+    },
+    {
+      "id": "30",
+      "country": "拉脫維亞",
+      "from": "2024",
+      "to": "2025"
+    },
+    {
+      "id": "31",
+      "country": "西班牙",
+      "from": "2024",
+      "to": "2025"
+    },
+    {
+      "id": "32",
+      "country": "匈牙利",
+      "from": "2024",
+      "to": "2025"
+    },
+    {
+      "id": "33",
+      "country": "克羅埃西亞",
+      "from": "2024",
+      "to": "2025"
+    },
+    {
+      "id": "34",
+      "country": "比利時",
+      "from": "2024",
+      "to": "2025"
+    },
+    {
+      "id": "35",
+      "country": "斯洛維尼亞",
+      "from": "2024",
+      "to": "2025"
+    },
+    {
+      "id": "36",
+      "country": "愛爾蘭",
+      "from": "2024",
+      "to": "2025"
+    },
+    {
+      "id": "37",
+      "country": "希臘",
+      "from": "2024",
+      "to": "2025"
+    },
+    {
+      "id": "38",
+      "country": "羅馬尼亞",
+      "from": "2024",
+      "to": "2025"
+    },
+    {
+      "id": "39",
+      "country": "保加利亞",
+      "from": "2024",
+      "to": "2025"
+    },
+    {
+      "id": "41",
+      "country": "馬爾他",
+      "from": "2024",
+      "to": "2025"
+    },
+    {
+      "id": "42",
+      "country": "賽普勒斯",
+      "from": "2024",
+      "to": "2025"
+    },
+    {
+      "id": "43",
+      "country": "愛沙尼亞",
+      "from": "2024",
+      "to": "2025"
+    }
+  ],
+  "outputFile": "/home/runner/work/emissionfactor/emissionfactor/data/output/EF_output_2026-12-12.csv",
   "reportFile": null,
   "attachmentFiles": [
+    {
+      "resourceId": "12",
+      "country": "芬蘭",
+      "filename": "eea_2026.csv",
+      "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-12-12/12_芬蘭/eea_2026.csv",
+      "sourceUrl": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
+      "format": "csv"
+    },
+    {
+      "resourceId": "13",
+      "country": "瑞典",
+      "filename": "eea_2026.csv",
+      "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-12-12/13_瑞典/eea_2026.csv",
+      "sourceUrl": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
+      "format": "csv"
+    },
+    {
+      "resourceId": "14",
+      "country": "德國",
+      "filename": "eea_2026.csv",
+      "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-12-12/14_德國/eea_2026.csv",
+      "sourceUrl": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
+      "format": "csv"
+    },
+    {
+      "resourceId": "16",
+      "country": "荷蘭",
+      "filename": "eea_2026.csv",
+      "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-12-12/16_荷蘭/eea_2026.csv",
+      "sourceUrl": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
+      "format": "csv"
+    },
+    {
+      "resourceId": "17",
+      "country": "法國",
+      "filename": "eea_2026.csv",
+      "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-12-12/17_法國/eea_2026.csv",
+      "sourceUrl": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
+      "format": "csv"
+    },
+    {
+      "resourceId": "19",
+      "country": "義大利",
+      "filename": "eea_2026.csv",
+      "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-12-12/19_義大利/eea_2026.csv",
+      "sourceUrl": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
+      "format": "csv"
+    },
+    {
+      "resourceId": "23",
+      "country": "波蘭",
+      "filename": "eea_2026.csv",
+      "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-12-12/23_波蘭/eea_2026.csv",
+      "sourceUrl": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
+      "format": "csv"
+    },
+    {
+      "resourceId": "24",
+      "country": "立陶宛",
+      "filename": "eea_2026.csv",
+      "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-12-12/24_立陶宛/eea_2026.csv",
+      "sourceUrl": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
+      "format": "csv"
+    },
+    {
+      "resourceId": "25",
+      "country": "盧森堡",
+      "filename": "eea_2026.csv",
+      "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-12-12/25_盧森堡/eea_2026.csv",
+      "sourceUrl": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
+      "format": "csv"
+    },
+    {
+      "resourceId": "26",
+      "country": "奧地利",
+      "filename": "eea_2026.csv",
+      "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-12-12/26_奧地利/eea_2026.csv",
+      "sourceUrl": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
+      "format": "csv"
+    },
+    {
+      "resourceId": "27",
+      "country": "葡萄牙",
+      "filename": "eea_2026.csv",
+      "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-12-12/27_葡萄牙/eea_2026.csv",
+      "sourceUrl": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
+      "format": "csv"
+    },
+    {
+      "resourceId": "28",
+      "country": "斯洛伐克",
+      "filename": "eea_2026.csv",
+      "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-12-12/28_斯洛伐克/eea_2026.csv",
+      "sourceUrl": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
+      "format": "csv"
+    },
+    {
+      "resourceId": "29",
+      "country": "丹麥",
+      "filename": "eea_2026.csv",
+      "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-12-12/29_丹麥/eea_2026.csv",
+      "sourceUrl": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
+      "format": "csv"
+    },
+    {
+      "resourceId": "30",
+      "country": "拉脫維亞",
+      "filename": "eea_2026.csv",
+      "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-12-12/30_拉脫維亞/eea_2026.csv",
+      "sourceUrl": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
+      "format": "csv"
+    },
+    {
+      "resourceId": "31",
+      "country": "西班牙",
+      "filename": "eea_2026.csv",
+      "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-12-12/31_西班牙/eea_2026.csv",
+      "sourceUrl": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
+      "format": "csv"
+    },
+    {
+      "resourceId": "32",
+      "country": "匈牙利",
+      "filename": "eea_2026.csv",
+      "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-12-12/32_匈牙利/eea_2026.csv",
+      "sourceUrl": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
+      "format": "csv"
+    },
+    {
+      "resourceId": "33",
+      "country": "克羅埃西亞",
+      "filename": "eea_2026.csv",
+      "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-12-12/33_克羅埃西亞/eea_2026.csv",
+      "sourceUrl": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
+      "format": "csv"
+    },
+    {
+      "resourceId": "34",
+      "country": "比利時",
+      "filename": "eea_2026.csv",
+      "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-12-12/34_比利時/eea_2026.csv",
+      "sourceUrl": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
+      "format": "csv"
+    },
+    {
+      "resourceId": "35",
+      "country": "斯洛維尼亞",
+      "filename": "eea_2026.csv",
+      "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-12-12/35_斯洛維尼亞/eea_2026.csv",
+      "sourceUrl": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
+      "format": "csv"
+    },
+    {
+      "resourceId": "36",
+      "country": "愛爾蘭",
+      "filename": "eea_2026.csv",
+      "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-12-12/36_愛爾蘭/eea_2026.csv",
+      "sourceUrl": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
+      "format": "csv"
+    },
+    {
+      "resourceId": "37",
+      "country": "希臘",
+      "filename": "eea_2026.csv",
+      "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-12-12/37_希臘/eea_2026.csv",
+      "sourceUrl": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
+      "format": "csv"
+    },
+    {
+      "resourceId": "38",
+      "country": "羅馬尼亞",
+      "filename": "eea_2026.csv",
+      "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-12-12/38_羅馬尼亞/eea_2026.csv",
+      "sourceUrl": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
+      "format": "csv"
+    },
+    {
+      "resourceId": "39",
+      "country": "保加利亞",
+      "filename": "eea_2026.csv",
+      "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-12-12/39_保加利亞/eea_2026.csv",
+      "sourceUrl": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
+      "format": "csv"
+    },
+    {
+      "resourceId": "40",
+      "country": "捷克",
+      "filename": "eea_2026.csv",
+      "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-12-12/40_捷克/eea_2026.csv",
+      "sourceUrl": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
+      "format": "csv"
+    },
+    {
+      "resourceId": "41",
+      "country": "馬爾他",
+      "filename": "eea_2026.csv",
+      "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-12-12/41_馬爾他/eea_2026.csv",
+      "sourceUrl": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
+      "format": "csv"
+    },
+    {
+      "resourceId": "42",
+      "country": "賽普勒斯",
+      "filename": "eea_2026.csv",
+      "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-12-12/42_賽普勒斯/eea_2026.csv",
+      "sourceUrl": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
+      "format": "csv"
+    },
+    {
+      "resourceId": "43",
+      "country": "愛沙尼亞",
+      "filename": "eea_2026.csv",
+      "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-12-12/43_愛沙尼亞/eea_2026.csv",
+      "sourceUrl": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
+      "format": "csv"
+    },
+    {
+      "resourceId": "5",
+      "country": "新加坡",
+      "filename": "SES_tabular.xlsx.coredownload.xlsx",
+      "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-12-12/5_新加坡/SES_tabular.xlsx.coredownload.xlsx",
+      "sourceUrl": "https://www.ema.gov.sg/content/dam/corporate/resources/singapore-energy-statistics/excel/SES_tabular.xlsx.coredownload.xlsx",
+      "format": "xlsx"
+    },
     {
       "resourceId": "9",
       "country": "菲律賓",
       "filename": "source_url.txt",
-      "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-10-16/9_菲律賓/source_url.txt",
+      "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-12-12/9_菲律賓/source_url.txt",
       "sourceUrl": "https://doe.gov.ph/announcements/national-grid-emission-factor-2019-202",
       "format": "text"
     },
     {
       "resourceId": "10",
       "country": "印度",
-      "filename": "CO2_Database_V_21.0.txt",
-      "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-10-16/10_印度/CO2_Database_V_21.0.txt",
+      "filename": "source_url.txt",
+      "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-12-12/10_印度/source_url.txt",
       "sourceUrl": "https://cea.nic.in/wp-content/uploads/baseline/2025/12/CO2_Database_V_21.0.xlsx",
       "format": "text"
     },
@@ -4177,7 +4822,7 @@
       "resourceId": "22",
       "country": "加拿大",
       "filename": "Download the alternative format.pdf",
-      "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-10-16/22_加拿大/Download the alternative format.pdf",
+      "localPath": "/home/runner/work/emissionfactor/emissionfactor/data/attachments/2026-12-12/22_加拿大/Download the alternative format.pdf",
       "sourceUrl": "https://publications.gc.ca/collections/collection_2026/eccc/En84-294-2026-eng.pdf",
       "format": "pdf"
     }

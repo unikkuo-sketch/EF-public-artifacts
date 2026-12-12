@@ -2,12 +2,18 @@
   "consensus": false,
   "rounds": 1,
   "producer": {
-    "runAt": "2026-10-16T15:56:46.735Z",
+    "runAt": "2026-12-12T04:11:55.866Z",
     "manifestFile": "/home/runner/work/emissionfactor/emissionfactor/data/output/producer-manifest.json"
   },
   "reviewer": {
     "pass": false,
     "failures": [
+      {
+        "id": "40",
+        "country": "捷克",
+        "kind": "report_status",
+        "message": "[報告狀態待確認] 捷克 #40：status=update_detected: EEA CSV 中找不到 Czechia"
+      },
       {
         "id": "9",
         "country": "菲律賓",
@@ -18,7 +24,19 @@
         "id": "10",
         "country": "印度",
         "kind": "report_status",
-        "message": "[報告狀態待確認] 印度 #10：status=needs_review"
+        "message": "[報告狀態待確認] 印度 #10：status=update_detected: 發現可能更新：Configured direct data file（未能自動解析係數）"
+      },
+      {
+        "id": "40",
+        "country": "捷克",
+        "kind": "attachment_unparsed",
+        "message": "[附件已下載但未解析係數] 捷克 #40：已下載 1 個附件，但狀態為 update_detected 且未解析出排放係數"
+      },
+      {
+        "id": "40",
+        "country": "捷克",
+        "kind": "discovery_missed",
+        "message": "[已發現來源卻未產出係數] 捷克 #40：已發現來源（年份 2026）但 CSV 無對應排放係數"
       },
       {
         "id": "1",
@@ -30,7 +48,13 @@
         "id": "10",
         "country": "印度",
         "kind": "attachment_unparsed",
-        "message": "[附件已下載但未解析係數] 印度 #10：已下載 1 個附件，但狀態為 needs_review 且未解析出排放係數"
+        "message": "[附件已下載但未解析係數] 印度 #10：已下載 1 個附件，但狀態為 update_detected 且未解析出排放係數"
+      },
+      {
+        "id": "10",
+        "country": "印度",
+        "kind": "discovery_missed",
+        "message": "[已發現來源卻未產出係數] 印度 #10：已發現來源（年份 2025）但 CSV 無對應排放係數"
       },
       {
         "id": "1",
@@ -41,5 +65,5 @@
     ]
   },
   "maintainer": null,
-  "disclaimer": "產出與規則式驗收未達共識，以下 5 項請人工核對；產出仍已發佈供查閱。"
+  "disclaimer": "產出與規則式驗收未達共識，以下 9 項請人工核對；產出仍已發佈供查閱。"
 }
