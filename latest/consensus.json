@@ -2,7 +2,7 @@
   "consensus": false,
   "rounds": 1,
   "producer": {
-    "runAt": "2026-12-12T04:11:55.866Z",
+    "runAt": "2026-12-25T17:44:06.390Z",
     "manifestFile": "/home/runner/work/emissionfactor/emissionfactor/data/output/producer-manifest.json"
   },
   "reviewer": {
@@ -13,6 +13,12 @@
         "country": "捷克",
         "kind": "report_status",
         "message": "[報告狀態待確認] 捷克 #40：status=update_detected: EEA CSV 中找不到 Czechia"
+      },
+      {
+        "id": "6",
+        "country": "馬來西亞",
+        "kind": "report_status",
+        "message": "[報告狀態待確認] 馬來西亞 #6：status=update_detected: 發現可能更新：Configured direct data file（未能自動解析係數）"
       },
       {
         "id": "9",
@@ -45,6 +51,12 @@
         "message": "[報告狀態與 CSV 不一致] 台灣 #1：報告狀態為已自動更新，但 CSV 無排放係數列"
       },
       {
+        "id": "6",
+        "country": "馬來西亞",
+        "kind": "discovery_missed",
+        "message": "[已發現來源卻未產出係數] 馬來西亞 #6：已發現來源（年份 2022、2024）但 CSV 無對應排放係數"
+      },
+      {
         "id": "10",
         "country": "印度",
         "kind": "attachment_unparsed",
@@ -65,5 +77,5 @@
     ]
   },
   "maintainer": null,
-  "disclaimer": "產出與規則式驗收未達共識，以下 9 項請人工核對；產出仍已發佈供查閱。"
+  "disclaimer": "產出與規則式驗收未達共識，以下 11 項請人工核對；產出仍已發佈供查閱。"
 }
